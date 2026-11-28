@@ -91,7 +91,7 @@ TIMELINE = [
     dict(kind="side", name="盗亦有道", quest="DaoYiYouDao",
          note="亡命徒陷阱左边篝火旁的敌人，击败得遗书；去飞贼营地交任务，"
               "★对话答案就写在遗书上；打完白赤练拿不到"),
-    dict(kind="item", name="虚空记忆之花 ×6", tag="quest.弦音.记忆之花6",
+    dict(kind="item", name="弦音", tag="quest.弦音.记忆之花6", quest="XianYin",
          note="★白赤练的硬前提：集齐 6 朵才解锁 NPC 助战（弦者），也才掉饰品【弦音护符】。"
               "分布：铁狂场地后续通路右手边 → 遗冢地 → 遗冢地向下雾林石边 → "
               "镜林深处前山崖 → 镜林深处传送点 → 三面幻境传送门中间"),
@@ -123,7 +123,7 @@ TIMELINE = [
          who="兰家大少", note="兰公子；★进庞镇前必须做到这步"),
     dict(kind="side", name="兰家大少 ② 汇报通道", quest="LanJiaGongZi", branch="2",
          who="兰家大少", note=""),
-    dict(kind="side", name="少主红丝带 ×5", quest="ShaoZhu",
+    dict(kind="side", name="少主", quest="ShaoZhu",
          note="集齐 5 个少主丝带信物，打沐小葵会多一个阶段，"
               "掉落武器【妖锯】与铁拳套铸魂材料碎片；★打 BOSS 前必须收满，否则永久错过"),
     dict(kind="boss", name="组织少主 沐小葵", ach="ACH_019", note="5 条红丝带齐才有隐藏阶段"),
@@ -282,7 +282,7 @@ TIMELINE = [
          note="★游戏内的任务类其实是 Demo-ZDDY（分类 Demo），不是正式主线 —— "
               "正式主线里这一章叫『喋血之路』（MainCh3-DieXueZhiLu，血色森林蛇信蛇牙两座雕像）。"
               "进大营：庞镇后街井底拿外门钥匙"),
-    dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
+    dict(kind="boss", name="七星剑阵", ach="ACH_021", quest="QiXingJianZhen",
          note="支路；掉校场钥匙 + 长柄金瓜 + 玉双环。本身也是个收集任务："
               "★集齐 6 朵七星弟子的记忆之花再去打（开地图追踪后键鼠按 V 开导航）"),
     dict(kind="boss", name="挑战地点 · 大榕树（夕阳小径）",
@@ -345,6 +345,8 @@ TIMELINE = [
     dict(kind="boss", name="横刀 毕峰", ach="ACH_030",
          note="★关键节点 1：打之前确保前面笼子里的人全都救出来了 —— 小翠爷爷、力者旁的男人、"
               "拿酒罐子的 NPC、空中的柳义。漏一个就整条支线错过"),
+    dict(kind="side", name="横刀", quest="JiangHuRenShi",
+         note="击杀横刀队长（毕峰）后，回去告知江湖豪杰。注意任务类名是 JiangHuRenShi"),
     dict(kind="item", name="无根仙露",
          note="★横刀·毕峰战场走左侧岩石上的楼梯（凉亭后的石头上）。这是陆三迁唯一的解药"),
     dict(kind="item", name="脱落的牢笼拉杆",
@@ -418,6 +420,9 @@ TIMELINE = [
     dict(kind="boss", name="雪后血色森林 · 三面魔偶",
          note="★进断魂山前先去血色森林：推进山庄后会解锁雪后赤色森林，白赤练原位置出现三面魔偶。"
               "★★必须用炽刃（长形黑伤铸魂）打，不用就任务失败；先去见少主 3 人再打会有额外助战"),
+    dict(kind="item", name="龙柱", quest="LongZhu",
+         note="★和『血脉觉醒』是两个任务：血脉觉醒是完成五处试炼，这条是找到并触碰各处的龙柱。"
+              "第一处在悲泣溪谷龙柱附近"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 5", quest="XueMaiJueXing", tp=("1", 4),
          who="血脉觉醒", ach="ACH_033",
          note="★幻境庄园（Mirage Estate）：连廊传送点沿右边连廊一直走，尽头断开处有钩锁，"
