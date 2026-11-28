@@ -47,6 +47,15 @@ TIMELINE = [
          note="驿站老弓手右侧房子里躲着一个人，打完斧老大后跟他对话，"
               "再去斧老大关押处（传送点）的坟墓互动获得。★第二章剧情断掉就没"),
     dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
+    dict(kind="side", name="风车",
+         note="悲泣溪谷 · 驿站铃铛附近接取，得饰品【神机指环】。"
+              "★当前版本做不完：第二章到不了风车那里，打完白赤练驿站的人不再出现"),
+    dict(kind="side", name="三面混沌",
+         note="悲泣溪谷 · 圣母像裂缝铃铛附近接取。★易错过：打镜林那一战之前要拿齐 5 样"
+              "（其一：游医 / 其二：寒冰与混沌 / 其三：三魂合一 / 带有三种字迹的残页 / "
+              "关于『玉琮』的研究笔录，都在戏梦山庄）；并先铸好炽刃，"
+              "用它打败卅四号·混沌魔偶『玉琮』。关联奖杯四释『玉』囚"),
+
     dict(kind="item", name="杀气塔底部钥匙",
          note="溪谷深处通关奖励，拿它进杀气塔底部，炸开红房子入口"),
     dict(kind="side", name="红房子入口 · 炸开", tag="xg.杀气塔.已炸开红房子入口",
@@ -95,6 +104,11 @@ TIMELINE = [
     dict(kind="purple", name="血脉觉醒 · 龙柱 2", quest="XueMaiJueXing", tp=("1", 1),
          who="血脉觉醒", note="血色森林龙柱铃铛，镜林红光洞窟内"),
     dict(kind="item", name="猎手链镰", note="龙柱 2 和龙柱 5 的开门钥匙，没有就进不去"),
+    dict(kind="side", name="以彼之道",
+         note="血色森林 · 杀气塔六层铃铛附近接取；但要先去陆家村地区的『湖畔』铃铛附近走一趟"),
+    dict(kind="side", name="拳心",
+         note="血色森林 · 杀气塔六层铃铛附近接取。前置两件事：第三章带齐五条少主红丝带去打沐小葵，"
+              "以及第十章的大雪 —— 下雪后血色森林杀气塔才开放"),
     dict(kind="side", name="榕树之心 ① 血色森林", quest="RongShuZhiXin", tp=("1", 0),
          who="榕树之心",
          note="地图右下角「迷雾消散处」传送点，跳下山崖进湖，与榕树互动进挑战场，打赢得榕树之心"),
@@ -149,8 +163,8 @@ TIMELINE = [
          note="★真结局支线：陆家村梯田，梯田铃铛右侧的红色稻草人（盾牌傀儡训练场对面），"
               "互动进试炼场。掉【炎茹的面具】，四张灭法面具之一。"
               "※名字以存档标签为准：炎茹（攻略里的颜如/颜茹是转抄）"),
-    dict(kind="side", name="人偶中枢 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
-         who="人偶中枢",
+    dict(kind="side", name="梦差幻境 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
+         who="梦差幻境",
          note="人偶试验场 BOSS 后开传送门 → 梦差密室 → 坐电梯下到人偶中枢，"
               "遇见挂在百根丝线上的三眼人偶，睁开第 1 只眼。剩余第 2、3 只眼在大营和枷笼山"),
     dict(kind="side", name="狡兔三窟 ② 陆家村", tag="jtsk.狡兔三窟.2",
@@ -243,8 +257,8 @@ TIMELINE = [
 
     # ==================== 阶段 5 · 正道大营 ====================
     dict(stage="正道大营", sub="主线同名 · 两个致命顺序"),
-    dict(kind="purple", name="人偶中枢 ② 第 2 只眼",
-         who="人偶中枢",
+    dict(kind="purple", name="梦差幻境 ② 第 2 只眼",
+         who="梦差幻境",
          note="大营附近的传送门进三眼人偶领域，睁开第 2 只眼"),
     dict(kind="main", name="正道大营", note="庞镇后街井底拿外门钥匙"),
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
@@ -277,6 +291,10 @@ TIMELINE = [
     dict(kind="side", name="妙手空空 ④ 梅谷湖段", quest="MiaoShouKongKong", branch="5-1",
          who="妙手空空", note="梅谷村小张藏身处；这边只能拿到部分宝藏，其余要后面的剧情"),
     dict(kind="main", name="机关船", note="紫色异闻 Sha-Chi Powered Boat"),
+    dict(kind="purple", name="浮华引",
+         note="梅谷湖 · 梅谷乐坊船坞铃铛附近接取。关联奖杯独步烟波"),
+    dict(kind="side", name="白影",
+         note="梅谷湖 · 幻术师遗迹铃铛附近多处可接之一"),
     dict(kind="item", name="杀气塔下部通道",
          note="★只能坐船去，走陆地到不了。梅谷湖唯一需要开船才能到的区域"),
     dict(kind="purple", name="虚荣之诱", note="紫色异闻 Allure of Vanity"),
@@ -293,8 +311,8 @@ TIMELINE = [
 
     # ==================== 阶段 7 · 枷笼山 ====================
     dict(stage="枷笼山", sub="进戏梦山庄前最后一段"),
-    dict(kind="purple", name="人偶中枢 ③ 第 3 只眼",
-         who="人偶中枢",
+    dict(kind="purple", name="梦差幻境 ③ 第 3 只眼",
+         who="梦差幻境",
          note="★第 3 只眼睁开时掉两件关键道具：人偶舌头（开红房子）与水晶人偶眼·阴（至高者前置）"),
     dict(kind="item", name="白山密令",
          note="初入枷笼山，道路右手边遇到一个女侠，对话后离开走一段会听到她叫你，回去就能拿"),
@@ -326,6 +344,7 @@ TIMELINE = [
     dict(kind="item", name="粗糙煌心",
          note="推进【小翠】支线，在圣母娘娘宗祠再遇小翠爷爷时获得；拿到才能摸铃铛"),
     dict(kind="item", name="绝地求生令", note="圣母娘娘宗祠内，荒行子记忆之花旁边"),
+    dict(kind="side", name="正义蒙尘", note="枷笼山 · 圣母娘娘宗祠铃铛附近接取，记忆之花收集线"),
     dict(kind="side", name="英雄悲歌", note="★拉杆放下笼子拿任务道具，交付后掉影之武装【墨雪无痕】"),
     dict(kind="side", name="赎罪名单",
          note="★关键节点 3：最终必须选『并不能洗去你的罪孽』，选错白雪儿不出现"),
@@ -358,6 +377,8 @@ TIMELINE = [
          note="★集齐 4 张灭法面具才能进（3 张来自各属性稻草人挑战，第 4 张在红房子）。"
               "★区域内部不能传送，走之前把每个铃铛范围的东西清干净再往前，"
               "漏了只能退回最初铃铛重走一遍"),
+    dict(kind="main", name="四大蛇屋",
+         note="庞镇 · 青蛇屋铃铛附近多处可接之一，拿『龙形令牌』。关联奖杯世浊人心空"),
     dict(kind="gate", name="青蛇屋蛇首机关",
          note="★开门前回头确认：上面所有跨区线都清了没有"),
 
@@ -390,6 +411,8 @@ TIMELINE = [
     dict(kind="main", name="破局", note="断魂之后的主线收尾"),
     dict(kind="boss", name="力者 + 锯者", ach="ACH_026",
          note="★打之前先找陆解远对话（最后的正道营地传送点附近），不对话少一个铸魂材料"),
+    dict(kind="side", name="断指",
+         note="断魂山，游戏数据里没有固定地点；前置是先拿到虎炮（得自雷当）"),
     dict(kind="boss", name="三大鬼差", ach="ACH_031"),
     dict(kind="boss", name="蒙花", ach="ACH_027", note="普通结局最终 Boss"),
     dict(kind="side", name="隔绝楔子 ④ 收尾", quest="GeJueXieZi", branch="S2",
