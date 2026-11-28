@@ -82,9 +82,30 @@ python fetch_codec.py
 2. **BOSS** `BossRecord.*.Records.*.KillCount > 0`
 3. **进度标签** `EventPipeline.GlobalTags` 的中文标签（如 `xg.玉儿.给玉儿血肉花`）—— 最细
 4. **任务分支** `Narrative.NarrativeSavedQuests.X.BranchType`
+5. **人工标注** `manual="done"` —— 兜底，见下
 
 当前所在阶段用 `BellManager.RecentlyInteractedAtByMap` 的铃铛时间戳判定，
 不能用「第一个进行中节点」——已通过的地图里还挂着跨区任务，会误判。
+
+### 两个容易踩的坑
+
+**分步任务的「进行中」会骗人。** 像小翠线这种 ①②③ 跨图的，第一步早就做完了，
+但整条线的分支仍是 `BranchActivating`，自动判定会显示「进行中」，看着像还有活没干。
+所以数据里留了 `manual` 字段，直接把结论写死：
+
+```python
+dict(name="小翠 ① 陆家村接取", manual="done", manual_note="已接取 · 余下在枷笼山")
+```
+
+**别拿任务整体状态当单个节点的状态。** 这是同一个坑的根源：任务没结束 ≠ 这个节点没做完。
+现在的做法是能按字段判就按字段判，判不出来就人工标注，绝不拿 QC 状态糊上去。
+
+### 道具层
+
+除了任务节点，还有一类 `kind="item"` 的道具节点（🎒），记的是**会永久错过的关键物品**
+——钥匙、解药、开门道具这类。它们不参与待办统计，状态一律显示「道具 · 按位置取」，
+因为存档里没有可靠的背包字段，硬判只会误报。
+
 
 ---
 
