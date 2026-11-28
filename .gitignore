@@ -1,0 +1,32 @@
+# 生成产物（每次运行都会变，不入版本库）
+roadmap.html
+roadmap.md
+roadmap.png
+roadmap-detail-*.png
+
+# 玩家自己的存档解密结果 —— 绝对不要提交
+save_snapshot/*.json
+save_snapshot/.pbz_codec.dll
+
+# 第三方解码器二进制（MIT，但由使用者自行获取，见 README）
+*.dll
+.codec.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地探测用的临时文件
+.edgeprofile/
+_*
+!.gitignore
