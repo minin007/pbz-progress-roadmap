@@ -216,7 +216,9 @@ TIMELINE = [
     dict(kind="purple", name="昆仑三杰 ② 找魏三船", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="庞镇后街井底，取正道大营外门钥匙"),
     dict(kind="purple", name="泣声何来 ④ 取幻刃开北门", quest="QiShengHeLai", branch="4",
-         who="泣声何来", note="击败城镇西侧主线首领拿幻刃，解锁北侧通往梅谷湖的路"),
+         who="泣声何来",
+         note="击败城镇西侧主线首领拿幻刃，解锁北侧通往梅谷湖的路。"
+              "★这不是终点：真正完成在枷笼山，见后面的收尾节点"),
     dict(kind="purple", name="湖心秘密 ③ 集齐 4 张灭法面具", quest="HuXinMiMi", branch="3",
          who="湖心秘密",
          note="★真结局硬条件。已确认的一张是炎茹（陆家村梯田稻草人）；"
@@ -276,8 +278,6 @@ TIMELINE = [
     dict(kind="purple", name="虚荣之诱", note="紫色异闻 Allure of Vanity"),
     dict(kind="boss", name="风雪刀客", ach="ACH_025"),
     dict(kind="boss", name="游龙 / 烟千岁 / 独眼弓客", ach="ACH_028", note="独步烟波"),
-    dict(kind="purple", name="泣声何来 ⑤ 囚山找源头", quest="QiShengHeLai", infer=True,
-         who="泣声何来", note="登上囚山神龛，击败首领找哭声源头"),
     dict(kind="purple", name="湖心秘密 ④ 击败全部至高者", quest="HuXinMiMi", branch="S4",
          who="湖心秘密", ach="ACH_032", note="★真结局硬条件"),
     dict(kind="purple", name="幻术琵琶 ③ 修复琵琶 · 梅谷湖", quest="HuanShuPiPa", branch="3",
@@ -327,6 +327,9 @@ TIMELINE = [
          note="★关键节点 3：最终必须选『并不能洗去你的罪孽』，选错白雪儿不出现"),
     dict(kind="side", name="白雪儿", note="★赎罪名单选对后才出现，接完去庞镇完成"),
     dict(kind="boss", name="昆仑叛教者 荒行子", ach="ACH_022"),
+    dict(kind="gate", name="泣声何来 · 枷笼山收尾",
+         note="★荒行子打完后，跳到他场地底部，与和弦的遗体互动，泣声何来才真正完成。"
+              "奖励影之武装【虚空华扇】。这一步不做，任务就永远卡在未完成"),
     dict(kind="purple", name="昆仑三杰 ⑤ 荒行子", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="任务收尾"),
     dict(kind="side", name="榕树之心 ⑤ 枷笼山", quest="RongShuZhiXin", tp=("1", 4),
