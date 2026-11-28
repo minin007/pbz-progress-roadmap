@@ -46,7 +46,16 @@ TIMELINE = [
     dict(kind="item", name="坚岩护腕",
          note="驿站老弓手右侧房子里躲着一个人，打完斧老大后跟他对话，"
               "再去斧老大关押处（传送点）的坟墓互动获得。★第二章剧情断掉就没"),
-    dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),    dict(kind="side", name="三面混沌",
+    dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
+    dict(kind="side", name="血肉花", quest="XueRouHua", tag="xg.玉儿.给玉儿血肉花",
+         ach="ACH_038",
+         note="杀气塔一层有隐藏入口 → 打隐藏 BOSS 新娘阿花 → 得血肉花交给玉儿。"
+              "★交完才能在庞镇推进后续，拿到饰品【开光玉佩】"),
+    dict(kind="boss", name="亡命徒 荆野", boss=["BP_Monster_JingYe"], note="见习医师的截止点"),
+    dict(kind="side", name="见习医师", quest="JianXiYiShi", ach="ACH_038",
+         note="击败斧老大后玉儿会来驿站接取，草药位置在地图上标着；"
+              "★必须在打败第二章关底荆野之前交完"),
+    dict(kind="side", name="三面混沌",
          note="悲泣溪谷 · 圣母像裂缝铃铛附近接取。★易错过：打镜林那一战之前要拿齐 5 样"
               "（其一：游医 / 其二：寒冰与混沌 / 其三：三魂合一 / 带有三种字迹的残页 / "
               "关于『玉琮』的研究笔录，都在戏梦山庄）；并先铸好炽刃，"
@@ -74,14 +83,6 @@ TIMELINE = [
          note="含虚空的幻象、蛇之倒影"),
     dict(kind="boss", name="剑痴 花千笑", ach="ACH_017", note="森林开场"),
     dict(kind="purple", name="虚空幻象", quest="XuKongHuanXiang", note="紫色异闻 Illusion of Inanis"),
-    dict(kind="side", name="血肉花", quest="XueRouHua", tag="xg.玉儿.给玉儿血肉花",
-         ach="ACH_038",
-         note="杀气塔一层有隐藏入口 → 打隐藏 BOSS 新娘阿花 → 得血肉花交给玉儿。"
-              "★交完才能在庞镇推进后续，拿到饰品【开光玉佩】"),
-    dict(kind="side", name="见习医师", quest="JianXiYiShi", ach="ACH_038",
-         note="击败斧老大后玉儿会来驿站接取，草药位置在地图上标着；"
-              "★必须在打败第二章关底荆野之前交完"),
-    dict(kind="boss", name="亡命徒 荆野", boss=["BP_Monster_JingYe"], note="见习医师的截止点"),
     dict(kind="side", name="救死扶伤", quest="JiuSiFuShang", ach="ACH_038",
          note="飞贼营地接玉儿的支线，完成得饰品【静心小葫芦】；★打完白赤练就拿不到了"),
     dict(kind="side", name="白山秘闻 ① 接取 · 救孟小师妹", quest="BaiShanMiWen", branch="S1",
@@ -189,6 +190,7 @@ TIMELINE = [
     # ==================== 阶段 4 · 庞镇 ====================
     dict(stage="庞镇", sub="死镇 · 中枢枢纽"),
     dict(kind="main", name="死镇", note="庞镇主线，进镇后推进"),
+    dict(kind="main", name="机关船", note="紫色异闻 Sha-Chi Powered Boat"),
     dict(kind="side", name="白头客",
          note="庞镇旧酒窖。前置：进庞镇、能到旧酒窖。"
               "在旧酒窖调查三处与白头客有关的痕迹，跟随任务追踪推进，三处确认后任务结束。"
@@ -311,7 +313,6 @@ TIMELINE = [
     dict(stage="梅谷湖", sub="机关船 · 真结局主战场"),
     dict(kind="side", name="妙手空空 ④ 梅谷湖段", quest="MiaoShouKongKong", branch="5-1",
          who="妙手空空", note="梅谷村小张藏身处；这边只能拿到部分宝藏，其余要后面的剧情"),
-    dict(kind="main", name="机关船", note="紫色异闻 Sha-Chi Powered Boat"),
     dict(kind="purple", name="浮华引",
          note="梅谷湖 · 梅谷乐坊船坞铃铛附近接取。关联奖杯独步烟波"),
     dict(kind="side", name="白影",
@@ -410,6 +411,7 @@ TIMELINE = [
 
     # ==================== 阶段 8 · 戏梦山庄 ====================
     dict(stage="戏梦山庄", sub="碧血照重明 · 单向推进"),
+    dict(kind="main", name="破局", note="断魂之后的主线收尾"),
     dict(kind="main", name="碧血照重明", note="穿过山庄"),
     dict(kind="boss", name="虎炮 雷当", ach="ACH_024"),
     dict(kind="side", name="妙手空空 ⑤ 戏梦山庄段", quest="MiaoShouKongKong", branch="6-1",
@@ -437,7 +439,6 @@ TIMELINE = [
               "少一个铸魂材料；（2）支线【小翠】的后续——最后的正道营地传送点附近找陆解远对话。"
               "两条都办完再进，进去就出不来"),
     dict(kind="main", name="断魂", note="★最后的钟声，进去就出不来"),
-    dict(kind="main", name="破局", note="断魂之后的主线收尾"),
     dict(kind="boss", name="力者 + 锯者", ach="ACH_026",
          note="★打之前先找陆解远对话（最后的正道营地传送点附近），不对话少一个铸魂材料"),
     dict(kind="side", name="断指",
