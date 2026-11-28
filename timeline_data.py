@@ -90,12 +90,19 @@ TIMELINE = [
     dict(kind="side", name="小翠 ① 陆家村接取", quest="XiaoCui", branch="1",
          manual="done", manual_note="已接取 · 余下在枷笼山",
          who="小翠", note="小翠家的门；后续在枷笼山继续，无根仙露那边才拿得到"),
-    dict(kind="side", name="大黄", quest="DaHuang", note="幸存者小院旁"),
+    dict(kind="side", name="大黄 ① 接取", quest="DaHuang", manual="done",
+         manual_note="已接取 · 余下在庞镇",
+         who="大黄",
+         note="幸存者小院北屋，和面戴大花面具昏睡的猎户对话，得『猎户的犬铃』。"
+              "陆家村只有接取这一步，没别的可做 —— 下个节点在庞镇"),
     dict(kind="side", name="入梦祈子", lost_if="ljc.女织.死亡",
          note="★三人偶水井铃铛 → 跳河到对岸 → 岔路右侧走到尽头院子 → 屋内床上戴大花面具的女织对话接取。"
               "存档里没有这条任务记录，且女织已有死亡标签，本轮大概率接不到了，进游戏异闻日志确认"),
     dict(kind="side", name="人偶中枢", quest="RenOuZhongShu", note="梦差密室开门进入"),
-    dict(kind="side", name="狡兔三窟", quest="JiaoTuSanKu", note="收集"),
+    dict(kind="side", name="狡兔三窟 ② 陆家村", quest="JiaoTuSanKu", branch="2",
+         who="狡兔三窟",
+         note="共 5 处藏匿点，小张分身：血色森林（飞贼营地旁）→ 陆家村 → 庞镇 → 梅谷湖 → 戏梦山庄竹林小径。"
+              "本处是陆家村这一站，第 1 处已在血色森林做完"),
     dict(kind="side", name="妙手空空 ② 陆家村段", quest="MiaoShouKongKong", branch="3-1",
          who="妙手空空", note="小张分身"),
     dict(kind="purple", name="泣声何来 ③ 问珠儿", quest="QiShengHeLai", branch="3",
@@ -123,6 +130,10 @@ TIMELINE = [
     dict(kind="side", name="相煎何急"), dict(kind="side", name="慈母心"),
     dict(kind="side", name="再会兄长", note="黄家大宅；钥匙找牛掌柜"),
     dict(kind="boss", name="女妖 骨婉约", note="掉正道大营外门钥匙"),
+    dict(kind="side", name="大黄 ② 庞镇找狗", quest="DaHuang", branch="1",
+         who="大黄",
+         note="戏声缥缈的水塘铃铛 → 向东 → 窄巷 → 顺滑索落地 → 进院子，"
+              "找到已经死去的金色猎犬并互动，任务即完成"),
     dict(kind="side", name="归途 ③ 后街调查尸体", quest="GuiTu", branch="3-A",
          who="归途", note="★进镇第一件事：后街故屋"),
     dict(kind="side", name="兰家大少 ③ 后街", quest="LanJiaGongZi", branch="3",
