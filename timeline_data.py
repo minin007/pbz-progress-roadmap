@@ -27,8 +27,15 @@ TIMELINE = [
     dict(kind="boss", name="斧老大 彭猛", ach="ACH_014", note="主线必打"),
     dict(kind="boss", name="新娘阿花", ach="ACH_015", note="可选首领，掉【血肉花】前置"),
     dict(kind="boss", name="猎杀者 追命", ach="ACH_016", note="溪谷关底"),
-    dict(kind="side", name="清理门户", quest="QingLiMenHu", note="屋顶老弓手，白赤练后他会死"),
-    dict(kind="side", name="难言之隐", quest="NanYanZhiYin", note="铁匠"),
+    dict(kind="side", name="清理门户", quest="QingLiMenHu",
+         note="驿站传送点屋顶的老弓手接取，完成得【影之武装·羽弓】。"
+              "★第二章后续剧情会让驿站支线断掉，越早做越好"),
+    dict(kind="side", name="难言之隐", quest="NanYanZhiYin",
+         note="驿站传送点，一堵要用巨凶斧劈开的墙；靠近触发接取，"
+              "击败斧老大后能劈开进去，拿线索后回驿站交任务。★同样会被第二章剧情掐断"),
+    dict(kind="item", name="坚岩护腕",
+         note="驿站老弓手右侧房子里躲着一个人，打完斧老大后跟他对话，"
+              "再去斧老大关押处（传送点）的坟墓互动获得。★第二章剧情断掉就没"),
     dict(kind="side", name="希谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
     dict(kind="item", name="杀气塔底部钥匙",
          note="希谷深处通关奖励，拿它进杀气塔底部，炸开红房子入口"),
@@ -50,12 +57,15 @@ TIMELINE = [
     dict(kind="boss", name="剑痴 花千笑", ach="ACH_017", note="森林开场"),
     dict(kind="purple", name="虚空幻象", quest="XuKongHuanXiang", note="紫色异闻 Illusion of Inanis"),
     dict(kind="side", name="血肉花", quest="XueRouHua", tag="xg.玉儿.给玉儿血肉花",
-         ach="ACH_038", note="玉儿；白赤练前必须交完"),
+         ach="ACH_038",
+         note="杀气塔一层有隐藏入口 → 打隐藏 BOSS 新娘阿花 → 得血肉花交给玉儿。"
+              "★交完才能在庞镇推进后续，拿到饰品【开光玉佩】"),
     dict(kind="side", name="见习医师", quest="JianXiYiShi", ach="ACH_038",
-         note="3 味药材；击败荆野前交"),
+         note="击败斧老大后玉儿会来驿站接取，草药位置在地图上标着；"
+              "★必须在打败第二章关底荆野之前交完"),
     dict(kind="boss", name="亡命徒 荆野", boss=["BP_Monster_JingYe"], note="见习医师的截止点"),
     dict(kind="side", name="救死扶伤", quest="JiuSiFuShang", ach="ACH_038",
-         note="救 4 名飞贼；白赤练前"),
+         note="飞贼营地接玉儿的支线，完成得饰品【静心小葫芦】；★打完白赤练就拿不到了"),
     dict(kind="side", name="白山秘闻 ① 接取 · 救孟小师妹", quest="BaiShanMiWen", branch="S1",
          who="白山秘闻", note="兰兰接；白赤练前必须接"),
     dict(kind="side", name="妙手空空 ① 森林段", quest="MiaoShouKongKong", branch="1-1",
@@ -83,10 +93,19 @@ TIMELINE = [
          who="兰家大少", note="兰公子；★进庞镇前必须做到这步"),
     dict(kind="side", name="兰家大少 ② 汇报通道", quest="LanJiaGongZi", branch="2",
          who="兰家大少", note=""),
-    dict(kind="side", name="少主红丝带 ×5", quest="ShaoZhu", note="隐藏阶段与妖锯前置"),
+    dict(kind="side", name="少主红丝带 ×5", quest="ShaoZhu",
+         note="集齐 5 个少主丝带信物，打沐小葵会多一个阶段，"
+              "掉落武器【妖锯】与铁拳套铸魂材料碎片；★打 BOSS 前必须收满，否则永久错过"),
     dict(kind="boss", name="组织少主 沐小葵", ach="ACH_019", note="5 条红丝带齐才有隐藏阶段"),
-    dict(kind="side", name="人偶木心", quest="RenOuMuXin", note="歌女人偶"),
-    dict(kind="side", name="一个不留", quest="YiGeBuLiu", note="飞贼秘籍 + 信徒必须选「不信奉」"),
+    dict(kind="item", name="琥珀碎片 04",
+         note="打完关底 BOSS 看完 CG，回头右手边树下有个宝箱。"
+              "★漏了要回电梯废墟卡进踩开关上去拿"),
+    dict(kind="side", name="人偶木心", quest="RenOuMuXin",
+         note="幽蓝萤火之庙旁听歌女子处接取，她丈夫在幸存者小院，之后跟地图指引走"),
+    dict(kind="side", name="一个不留", quest="YiGeBuLiu",
+         note="回第二章飞贼营地杀小张洞下面的狂化飞贼拿『飞贼的秘籍』，"
+              "去第三章碧海大师场地那扇关着的门旁给受伤飞贼；信徒对话必须选「不信奉」。"
+              "★避箭护符要在下井前做完，下井后推剧情再回来这个飞贼会死"),
     dict(kind="side", name="小翠 ① 陆家村接取", quest="XiaoCui", branch="1",
          manual="done", manual_note="已接取 · 余下在枷笼山",
          who="小翠", note="小翠家的门；后续在枷笼山继续，无根仙露那边才拿得到"),
@@ -97,7 +116,11 @@ TIMELINE = [
               "陆家村只有接取这一步，没别的可做 —— 下个节点在庞镇"),
     dict(kind="side", name="入梦祈子", lost_if="ljc.女织.死亡",
          note="★三人偶水井铃铛 → 跳河到对岸 → 岔路右侧走到尽头院子 → 屋内床上戴大花面具的女织对话接取。"
-              "存档里没有这条任务记录，且女织已有死亡标签，本轮大概率接不到了，进游戏异闻日志确认"),
+              "注意：不接也不影响饰品【慈母护符】（那件是水井左侧主线道路尽头房子门口怪掉落），"
+              "所以它只是一条支线，不卡收集。存档无任务记录且女织已死亡，进游戏异闻日志确认"),
+    dict(kind="item", name="杀气琥珀 02",
+         note="三人偶水井传送点后方断桥处，跳下桥右转有 NPC。"
+              "★一定要先跟 NPC 对话，再去前面杀小怪拿记忆玫瑰，回来再对话；先杀怪会卡 BUG 拿不到"),
     dict(kind="purple", name="人偶中枢 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
          who="人偶中枢",
          note="人偶试验场 BOSS 后开传送门 → 梦差密室 → 坐电梯下到人偶中枢，"
@@ -123,7 +146,14 @@ TIMELINE = [
     dict(stage="庞镇", sub="死亡之镇 · 中枢枢纽"),
     dict(kind="main", name="死亡之镇 / 心之轨迹", note="下一张主线"),
     dict(kind="boss", name="舞狮尊主 烈焰", ach="ACH_020"),
-    dict(kind="side", name="不灭侠胆", note="★幻鬼酒馆；6 名侠客跪地时必须抢先击杀"),
+    dict(kind="side", name="不灭侠胆", 
+         note="幻鬼酒馆找紫衣头领接取。推图会遇到绿色血条的正道统领友军"
+              "（庞镇 2 个：戏声缥缈水塘、贫民窟；大营 4 个），"
+              "★必须在他变异前击杀，变异就永久错过记忆之花（变异太多还会少任务奖励）。"
+              "打完七星剑阵大师兄回幻鬼酒馆交任务，可换提取器并在地图标注记忆之花"),
+    dict(kind="item", name="黑石碎片（后街）",
+         note="后街乘凉处往前，经过圣母像供奉点后的小巷；"
+              "★先杀背大罐子的自爆怪，它最后自爆会把掉落的黑石碎片炸没"),
     dict(kind="side", name="勿相忘", note="★市集三楼；别先打疯婆子奎艳艳"),
     dict(kind="side", name="道剑佛心", note="幻鬼酒馆；青铜剑铸魂"),
     dict(kind="side", name="头牌花旦"), dict(kind="side", name="方块"),
@@ -165,9 +195,13 @@ TIMELINE = [
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
          note="支路；掉校场钥匙 + 长柄金瓜/玉双环"),
     dict(kind="side", name="白山秘闻 ② 收尾", quest="BaiShanMiWen", branch="PBZQuestBranch_4",
-         who="白山秘闻", ach="ACH_034", note="★乌冷霜 → 看毕桃桃肉身 → 最后才进校场打玉璧"),
-    dict(kind="boss", name="廿一号 剑偶玉璧", note="★顺序错则白山秘闻直接断"),
-    dict(kind="side", name="魔教之女", note="★鸽舍红衣女剑客绝对不要打，走锁链"),
+         who="白山秘闻", ach="ACH_034",
+         note="★顺序死记：先把白山秘闻做完，再进校场打剑偶玉壁。"
+              "校场在地图北边，要钥匙开门，钥匙是七星剑阵 BOSS 掉的；抢先打玉壁会永久错过饰品【残破容器】"),
+    dict(kind="boss", name="廿一号 剑偶玉璧", note="★顺序错则白山秘闻直接断，饰品也拿不到"),
+    dict(kind="side", name="魔教之女", 
+         note="鸽舍传送点附近触发；上鸽舍屋顶遇到【红衣女剑客】，★绝对别打死，从旁边的锁链逃走。"
+              "之后打七星剑阵会触发剧情，多拿饰品【同心双鱼佩】和记忆之花"),
     dict(kind="side", name="崇拜大侠的小雪", note="乱葬岗；击败食尸雪后"),
     dict(kind="purple", name="昆仑三杰 ③ 开外门进入", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="回陆家村地图，用钥匙开正道大营外门"),
