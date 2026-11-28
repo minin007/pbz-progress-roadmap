@@ -22,6 +22,8 @@ TIMELINE = [
     dict(stage="悲泣溪谷", sub="开局 · 逆流而上"),
     dict(kind="main", name="逆流而上", quest="MainCh1-NiLiuErShang",
          note="摆脱官道追兵 → 借道驿站 → 穿瀑布山洞"),
+    dict(kind="main", name="钢铁与蒸汽", quest="MainCh1-2-GangTieJuTa",
+         note="溪谷第二段主线，杀气塔一带"),
     dict(kind="boss", name="斧老大 彭猛", ach="ACH_014", note="主线必打"),
     dict(kind="boss", name="新娘阿花", ach="ACH_015", note="可选首领，掉【血肉花】前置"),
     dict(kind="boss", name="猎杀者 追命", ach="ACH_016", note="溪谷关底"),
@@ -85,6 +87,9 @@ TIMELINE = [
     dict(kind="side", name="小翠 ① 接取", quest="XiaoCui", branch="1",
          who="小翠", note="先拾【无根仙露】再开门"),
     dict(kind="side", name="大黄", quest="DaHuang", note="幸存者小院旁"),
+    dict(kind="side", name="入梦祈子", lost_if="ljc.女织.死亡",
+         note="★三人偶水井铃铛 → 跳河到对岸 → 岔路右侧走到尽头院子 → 屋内床上戴大花面具的女织对话接取。"
+              "存档里没有这条任务记录，且女织已有死亡标签，本轮大概率接不到了，进游戏异闻日志确认"),
     dict(kind="side", name="人偶中枢", quest="RenOuZhongShu", note="梦差密室开门进入"),
     dict(kind="side", name="狡兔三窟", quest="JiaoTuSanKu", note="收集"),
     dict(kind="side", name="妙手空空 ② 陆家村段", quest="MiaoShouKongKong", branch="3-1",

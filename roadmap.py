@@ -130,6 +130,8 @@ def status_of(save: Save, node: dict) -> tuple[str, str]:
             return "done", f"BOSS 已击杀（{bk}）"
     if node.get("tag") and save.has(node["tag"]):
         return "done", f"节点已达成（{node['tag']}）"
+    if node.get("lost_if") and save.has(node["lost_if"]):
+        return "locked", f"已错过（存档无任务记录，且存在 {node['lost_if']}）"
     if node.get("tp"):
         bid, idx = node["tp"]
         prog = save.tasks(node["quest"], bid)
