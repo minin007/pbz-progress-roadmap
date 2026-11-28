@@ -22,10 +22,12 @@ DIM = (139, 132, 121)
 GREEN = (46, 194, 126)
 AMBER = (245, 166, 35)
 GREY = (100, 96, 90)
+BLUE = (74, 158, 255)
 RED = (229, 72, 77)
 BOX_BG = (30, 26, 21)
 
-COL = {"done": GREEN, "active": AMBER, "todo": GREY, "locked": RED}
+COL = {"done": GREEN, "active": AMBER, "todo": GREY, "locked": RED,
+       "item": BLUE}
 
 W = 1180
 PAD = 40

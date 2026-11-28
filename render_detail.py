@@ -24,11 +24,13 @@ GOLD = (201, 162, 39)
 GREEN = (46, 194, 126)
 AMBER = (245, 166, 35)
 GREY = (122, 117, 110)
+BLUE = (74, 158, 255)
 RED = (229, 72, 77)
 MAP_BG = (38, 33, 27)
 MAP_FG = (196, 172, 126)
 
-COL = {"done": GREEN, "active": AMBER, "todo": GREY, "locked": RED}
+COL = {"done": GREEN, "active": AMBER, "todo": GREY, "locked": RED,
+       "item": BLUE}
 KIND_COL = {"main": (143, 184, 222), "purple": (196, 160, 232),
             "side": (168, 176, 164), "boss": (232, 160, 143),
             "ach": (232, 212, 143), "gate": (240, 160, 160)}

@@ -119,10 +119,14 @@ from timeline_data import TIMELINE  # noqa: E402
 
 
 KIND_LABEL = {"main": "主线", "purple": "紫色", "side": "支线",
-              "boss": "首领", "ach": "结局", "gate": "闸口"}
+              "boss": "首领", "ach": "结局", "gate": "闸口", "item": "道具"}
 
 
 def status_of(save: Save, node: dict) -> tuple[str, str]:
+    # 道具节点默认不判定（存档里多数没有对应字段），只按位置提示；
+    # 若该道具带了 tag，就让它走下面的 tag 判定。
+    if node.get("kind") == "item" and not node.get("tag"):
+        return "item", "道具 · 按位置取"
     if node.get("ach") and node["ach"] in save.unlocked:
         return "done", f"成就 {node['ach']} 已解锁"
     for bk in node.get("boss", []):
@@ -255,7 +259,7 @@ def stage_stats(rows):
     for r in rows:
         if r["type"] == "stage":
             cur = {"name": r["name"], "sub": r["sub"], "done": 0, "active": 0,
-                   "todo": 0, "locked": 0, "total": 0,
+                   "todo": 0, "locked": 0, "item": 0, "total": 0,
                    "current": r["current_stage"], "pending": []}
             out.append(cur)
         elif cur is not None:
@@ -267,7 +271,7 @@ def stage_stats(rows):
 
 
 def summary(save: Save, rows):
-    counts = {"done": 0, "active": 0, "locked": 0, "todo": 0}
+    counts = {"done": 0, "active": 0, "locked": 0, "todo": 0, "item": 0}
     for r in rows:
         if r["type"] == "node":
             counts[r["code"]] += 1
@@ -305,7 +309,7 @@ def next_actions(rows):
 
 # ---------------------------------------------------------------- Markdown
 
-MARK = {"done": "✅", "active": "▶️", "locked": "❌", "todo": "⬜"}
+MARK = {"done": "✅", "active": "▶️", "locked": "❌", "todo": "⬜", "item": "🎒"}
 
 
 def render_md(rows, s) -> str:
@@ -315,7 +319,8 @@ def render_md(rows, s) -> str:
            f"第 {s['cycle']+1} 轮 · 剩余 {s['days_left']} 天 · 死亡 {s['deaths']} 次 · "
            f"**成就 {s['ach']}/66**", "",
            f"完成 {s['counts']['done']} · 进行中 {s['counts']['active']} · "
-           f"未到达 {s['counts']['todo']} · 已错过 {s['counts']['locked']}", ""]
+           f"未到达 {s['counts']['todo']} · 已错过 {s['counts']['locked']} · "
+           f"道具 {s['counts']['item']}", ""]
     if cur:
         out += [f"> **现在在：{cur}**", ">",
                 "> " + " · ".join(f"{MARK[t['code']]}{t['name']}" for t in todo), ""]
@@ -338,7 +343,8 @@ def render_md(rows, s) -> str:
 # ---------------------------------------------------------------- HTML
 
 COLORS = {"done": ("#2ec27e", "#141c17"), "active": ("#f5a623", "#1f1a12"),
-          "locked": ("#e5484d", "#1e1414"), "todo": ("#7a756e", "#1a1714")}
+          "locked": ("#e5484d", "#1e1414"), "todo": ("#7a756e", "#1a1714"),
+          "item": ("#4a9eff", "#101a26")}
 
 
 def render_html(rows, s) -> str:
