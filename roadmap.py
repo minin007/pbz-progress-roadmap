@@ -134,6 +134,10 @@ def status_of(save: Save, node: dict) -> tuple[str, str]:
             return "done", f"BOSS 已击杀（{bk}）"
     if node.get("tag") and save.has(node["tag"]):
         return "done", f"节点已达成（{node['tag']}）"
+    # 人工标注：分步任务的某一步做完了，但整条线还在跑（分支仍 Activating），
+    # 自动判定会显示成「进行中」让人误以为没做完。manual 直接给结论。
+    if node.get("manual"):
+        return node["manual"], node.get("manual_note") or "人工标注"
     if node.get("lost_if") and save.has(node["lost_if"]):
         return "locked", f"已错过（存档无任务记录，且存在 {node['lost_if']}）"
     if node.get("tp"):
@@ -163,7 +167,12 @@ def status_of(save: Save, node: dict) -> tuple[str, str]:
             br = save.q(q)["branches"]
             act = [k for k, v in br.items() if v == ACTIVATING]
             done = [k for k, v in br.items() if v == COMPLETED]
-            return "active", f"{q} 进行中（已完成 {len(done)} 支，进行 {','.join(act) or '—'}）"
+            if not act:
+                # 没有进行中的分支：这一段已经没得做了，别让人以为还欠着
+                if done:
+                    return "done", f"本段已完成 · {len(done)} 支"
+                return "todo", f"{q} 未开始"
+            return "active", f"{len(done)} 支已完成 · 进行 {','.join(act)}"
         return "todo", f"{q} 未开始"
     return "todo", "未到达"
 
@@ -402,7 +411,7 @@ h1 small{{color:var(--dim);font-size:12px;font-weight:400;margin-left:8px}}
 .chips li.active{{border-color:#f5a623;color:#f5c06a}}
 
 .table{{max-width:1180px;margin:0 auto;padding:0 22px 70px}}
-.head,.tl{{display:grid;grid-template-columns:46px 56px 88px minmax(240px,1fr) 132px;
+.head,.tl{{display:grid;grid-template-columns:44px 52px 84px minmax(220px,1fr) minmax(160px,240px);
  align-items:start;column-gap:8px}}
 .head{{position:sticky;top:0;z-index:9;background:#15120f;padding:9px 0 8px;
  border-bottom:1px solid var(--line);font-size:11px;color:#6d665c;letter-spacing:.06em}}
@@ -420,8 +429,8 @@ h1 small{{color:var(--dim);font-size:12px;font-weight:400;margin-left:8px}}
 .k-ach{{background:#4d4429;color:#e8d48f}} .k-gate{{background:#4d2a2a;color:#f0a0a0}}
 .who{{font-size:10px;font-weight:400;padding:0 6px;margin-left:6px;border-radius:2px;
  background:#332d22;color:#c9b177;border:1px solid #4a4029}}
-.c-ev{{font-size:11px;text-align:right;padding-top:3px;color:#6a645a;white-space:nowrap;
- overflow:hidden;text-overflow:ellipsis}}
+.c-ev{{font-size:11px;text-align:right;padding-top:3px;color:#6a645a;
+ line-height:1.45;word-break:break-word}}
 .tl.done .c-name{{color:#cfe3d6}} .tl.done .c-ev{{color:#4e7360}}
 .tl.active{{background:linear-gradient(90deg,#1f1a12,transparent 65%)}}
 .tl.active .c-ev{{color:#b58a44}}

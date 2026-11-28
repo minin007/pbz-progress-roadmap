@@ -88,6 +88,7 @@ TIMELINE = [
     dict(kind="side", name="人偶木心", quest="RenOuMuXin", note="歌女人偶"),
     dict(kind="side", name="一个不留", quest="YiGeBuLiu", note="飞贼秘籍 + 信徒必须选「不信奉」"),
     dict(kind="side", name="小翠 ① 陆家村接取", quest="XiaoCui", branch="1",
+         manual="done", manual_note="已接取 · 余下在枷笼山",
          who="小翠", note="小翠家的门；后续在枷笼山继续，无根仙露那边才拿得到"),
     dict(kind="side", name="大黄", quest="DaHuang", note="幸存者小院旁"),
     dict(kind="side", name="入梦祈子", lost_if="ljc.女织.死亡",
