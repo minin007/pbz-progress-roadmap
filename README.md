@@ -7,6 +7,8 @@
 
 ![跨区任务线](docs/screenshots/task-lines.png)
 
+<sub>图不显示？[点这里直接打开](https://github.com/minin007/pbz-progress-roadmap/blob/main/docs/screenshots/task-lines.png)（GitHub 的图片代理在国内常被阻断）</sub>
+
 ---
 
 ## 它解决什么问题
@@ -18,6 +20,8 @@
 所以任何一步漏了，都会在那个阶段显形，而不是只在起点标一句「后面记得做」。
 
 ![推进时间轴](docs/screenshots/timeline-1.png)
+
+<sub>图不显示？[点这里直接打开](https://github.com/minin007/pbz-progress-roadmap/blob/main/docs/screenshots/timeline-1.png)</sub>
 
 ---
 
