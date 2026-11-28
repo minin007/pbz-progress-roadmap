@@ -153,7 +153,7 @@ TIMELINE = [
          who="人偶中枢",
          note="人偶试验场 BOSS 后开传送门 → 梦差密室 → 坐电梯下到人偶中枢，"
               "遇见挂在百根丝线上的三眼人偶，睁开第 1 只眼。剩余第 2、3 只眼在大营和枷笼山"),
-    dict(kind="side", name="狡兔三窟 ② 陆家村", quest="JiaoTuSanKu", branch="2",
+    dict(kind="side", name="狡兔三窟 ② 陆家村", tag="jtsk.狡兔三窟.2",
          who="狡兔三窟",
          note="共 5 处藏匿点，小张分身：血色森林（飞贼营地旁）→ 陆家村 → 庞镇 → 梅谷湖 → 戏梦山庄竹林小径。"
               "本处是陆家村这一站，第 1 处已在血色森林做完"),
@@ -268,13 +268,13 @@ TIMELINE = [
          who="昆仑三杰", note="回陆家村地图，用钥匙开正道大营外门"),
     dict(kind="purple", name="昆仑三杰 ④ 前往校场", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="一路杀到大营深处"),
-    dict(kind="side", name="妙手空空 ④ 梅谷湖段", quest="MiaoShouKongKong", branch="5-1",
-         who="妙手空空", note="梅谷村小张藏身处；这边只能拿到部分宝藏，其余要后面的剧情"),
     dict(kind="side", name="榕树之心 ③ 正道大营", quest="RongShuZhiXin", tp=("1", 2),
          who="榕树之心", note="人面榕树，进大营后台阶上山崖"),
 
     # ==================== 阶段 6 · 梅谷湖 ====================
     dict(stage="梅谷湖", sub="杀气驱动船 · 真结局主战场"),
+    dict(kind="side", name="妙手空空 ④ 梅谷湖段", quest="MiaoShouKongKong", branch="5-1",
+         who="妙手空空", note="梅谷村小张藏身处；这边只能拿到部分宝藏，其余要后面的剧情"),
     dict(kind="main", name="杀气驱动船", note="紫色异闻 Sha-Chi Powered Boat"),
     dict(kind="item", name="杀气塔下部通道",
          note="★只能坐船去，走陆地到不了。梅谷湖唯一需要开船才能到的区域"),
