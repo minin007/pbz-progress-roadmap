@@ -35,3 +35,7 @@ _*
 heybox_quests.json
 quests_manual.md
 
+
+# 从小黑盒任务指南 mod 导出的目录（第三方数据）
+guide_catalog.json
+
