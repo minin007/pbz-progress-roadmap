@@ -30,3 +30,8 @@ desktop.ini
 .edgeprofile/
 _*
 !.gitignore
+
+# 小黑盒任务数据包（第三方数据，仅本地参考，不进仓库）
+heybox_quests.json
+quests_manual.md
+
