@@ -46,13 +46,13 @@ TIMELINE = [
     dict(kind="item", name="坚岩护腕",
          note="驿站老弓手右侧房子里躲着一个人，打完斧老大后跟他对话，"
               "再去斧老大关押处（传送点）的坟墓互动获得。★第二章剧情断掉就没"),
-    dict(kind="side", name="希谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
+    dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
     dict(kind="item", name="杀气塔底部钥匙",
-         note="希谷深处通关奖励，拿它进杀气塔底部，炸开红房子入口"),
+         note="溪谷深处通关奖励，拿它进杀气塔底部，炸开红房子入口"),
     dict(kind="side", name="红房子入口 · 炸开", tag="xg.杀气塔.已炸开红房子入口",
-         note="做完希谷深处拿杀气塔底钥匙，引爆炸开入口。※只是打开入口，还进不去"),
-    dict(kind="side", name="四凶斧 · 拾书", quest="XiongFu", branch="1",
-         who="四凶斧", note="残偶谷底拾书触发，7 本跨区收集"),
+         note="做完溪谷深处拿杀气塔底钥匙，引爆炸开入口。※只是打开入口，还进不去"),
+    dict(kind="side", name="凶斧 · 拾书", quest="XiongFu", branch="1",
+         who="凶斧", note="残偶谷底拾书触发，7 本跨区收集"),
     dict(kind="side", name="隔绝楔子 ① 溪谷段", quest="GeJueXieZi", branch="1",
          who="隔绝楔子", note="杀气塔顶鬼差交浑源石；离开溪谷前必须交"),
     dict(kind="purple", name="泣声何来 ① 听哭声接取", quest="QiShengHeLai", branch="1",
@@ -343,7 +343,7 @@ TIMELINE = [
 
     # ==================== 闸口 ====================
     dict(stage="进戏梦山庄前", sub="单向门 · 过门枷笼山永久封锁"),
-    dict(kind="purple", name="赤红庄园 · 开门击败守关 Boss", quest="HongFangZi", branch="1",
+    dict(kind="purple", name="红房子 · 开门击败守关 Boss", quest="HongFangZi", branch="1",
          note="★不是进溪谷就能去：入口在溪谷杀气塔底（已炸开），但要人偶舌头才开得了门。"
               "舌头来自三眼人偶第 3 只眼（枷笼山）。★枷笼山打完才推得动。"
               "里面是双人战：拾荒傀儡 + 冰术修士，掉【湖心秘密】的最后一张灭法面具，"
