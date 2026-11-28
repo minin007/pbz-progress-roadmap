@@ -46,11 +46,7 @@ TIMELINE = [
     dict(kind="item", name="坚岩护腕",
          note="驿站老弓手右侧房子里躲着一个人，打完斧老大后跟他对话，"
               "再去斧老大关押处（传送点）的坟墓互动获得。★第二章剧情断掉就没"),
-    dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),
-    dict(kind="side", name="风车",
-         note="悲泣溪谷 · 驿站铃铛附近接取，得饰品【神机指环】。"
-              "★当前版本做不完：第二章到不了风车那里，打完白赤练驿站的人不再出现"),
-    dict(kind="side", name="三面混沌",
+    dict(kind="side", name="溪谷深处", quest="XiGuShenChu", note="紫色异闻 Deep in the Valley"),    dict(kind="side", name="三面混沌",
          note="悲泣溪谷 · 圣母像裂缝铃铛附近接取。★易错过：打镜林那一战之前要拿齐 5 样"
               "（其一：游医 / 其二：寒冰与混沌 / 其三：三魂合一 / 带有三种字迹的残页 / "
               "关于『玉琮』的研究笔录，都在戏梦山庄）；并先铸好炽刃，"
@@ -191,7 +187,7 @@ TIMELINE = [
     dict(stage="庞镇", sub="死镇 · 中枢枢纽"),
     dict(kind="main", name="死镇", note="庞镇主线，进镇后推进"),
     dict(kind="main", name="心之踪迹", note="紧接死镇的主线"),
-    dict(kind="boss", name="舞狮尊主 烈焰", ach="ACH_020"),
+    dict(kind="boss", name="舞狮馆深处", ach="ACH_020"),
     dict(kind="side", name="不灭侠胆", 
          note="幻鬼酒馆找紫衣头领接取。推图会遇到绿色血条的正道统领友军"
               "（庞镇 2 个：戏声缥缈水塘、贫民窟；大营 4 个），"
@@ -376,10 +372,7 @@ TIMELINE = [
     dict(kind="gate", name="梅谷湖雪山 · 开门",
          note="★集齐 4 张灭法面具才能进（3 张来自各属性稻草人挑战，第 4 张在红房子）。"
               "★区域内部不能传送，走之前把每个铃铛范围的东西清干净再往前，"
-              "漏了只能退回最初铃铛重走一遍"),
-    dict(kind="main", name="四大蛇屋",
-         note="庞镇 · 青蛇屋铃铛附近多处可接之一，拿『龙形令牌』。关联奖杯世浊人心空"),
-    dict(kind="gate", name="青蛇屋蛇首机关",
+              "漏了只能退回最初铃铛重走一遍"),    dict(kind="gate", name="青蛇屋蛇首机关",
          note="★开门前回头确认：上面所有跨区线都清了没有"),
 
     # ==================== 阶段 8 · 戏梦山庄 ====================
