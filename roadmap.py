@@ -387,6 +387,21 @@ def render_html(rows, s) -> str:
 
     chips = "".join(f'<li class="{t["code"]}">{MARK[t["code"]]} {t["name"]}</li>' for t in todo)
 
+    # 把跨区任务线图内嵌进来（base64），HTML 自包含，发给别人也不会丢图
+    import base64
+    png = ROOT / "roadmap.png"
+    if png.is_file():
+        b64 = base64.b64encode(png.read_bytes()).decode("ascii")
+        lines_html = (
+            '<section class="lines-wrap">'
+            '<h2>跨区任务线</h2>'
+            '<p class="cap">12 条跨地图的线，每一步钉在它发生的地图；断在第几环一眼看得出。</p>'
+            f'<img class="lines" alt="跨区任务线" src="data:image/png;base64,{b64}">'
+            '</section>')
+    else:
+        lines_html = ('<section class="lines-wrap"><p class="cap">'
+                      '（roadmap.png 还没生成，先运行 python render_png.py）</p></section>')
+
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -409,6 +424,10 @@ h1 small{{color:var(--dim);font-size:12px;font-weight:400;margin-left:8px}}
 .chips{{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}}
 .chips li{{font-size:12px;padding:2px 8px;border-radius:3px;background:#2a2419;border:1px solid #3d3423}}
 .chips li.active{{border-color:#f5a623;color:#f5c06a}}
+.lines-wrap{{max-width:1180px;margin:0 auto;padding:20px 22px 2px}}
+.lines-wrap h2{{margin:0 0 3px;font-size:15px;letter-spacing:.04em;color:#c9b177;font-weight:600}}
+.lines-wrap .cap{{margin:0 0 10px;font-size:11px;color:#6d665c}}
+.lines{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px;background:#15120f}}
 
 .table{{max-width:1180px;margin:0 auto;padding:0 22px 70px}}
 .head,.tl{{display:grid;grid-template-columns:44px 52px 84px minmax(220px,1fr) minmax(160px,240px);
@@ -477,6 +496,8 @@ footer{{text-align:center;color:#544e46;font-size:11px;padding:22px}}
     <ul class="chips">{chips}</ul>
   </div>
 </header>
+
+{lines_html}
 
 <div class="table">
   <div class="head">
