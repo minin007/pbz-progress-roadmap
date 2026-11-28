@@ -29,7 +29,15 @@ LOCKED = "BranchLocked"
 
 class Save:
     def __init__(self, slot: str = MAIN_SLOT):
-        self.d = json.loads((SNAP / f"{slot}.json").read_text("utf8"))
+        path = SNAP / f"{slot}.json"
+        if not path.is_file():
+            raise SystemExit(
+                f"缺少存档快照：{path}\n\n"
+                "先在项目目录下运行：\n"
+                "  python fetch_codec.py   # 取 Oodle 解码器（只需一次）\n"
+                "  python refresh.py       # 读游戏存档，生成 save_snapshot/*.json\n"
+            )
+        self.d = json.loads(path.read_text("utf8"))
         ach = json.loads((SNAP / "__Achievements__.json").read_text("utf8"))
         self.unlocked = set(ach["UnlockedIds"])
         self.counters = ach.get("Counters", {})
