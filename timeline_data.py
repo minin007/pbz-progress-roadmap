@@ -98,7 +98,10 @@ TIMELINE = [
     dict(kind="side", name="入梦祈子", lost_if="ljc.女织.死亡",
          note="★三人偶水井铃铛 → 跳河到对岸 → 岔路右侧走到尽头院子 → 屋内床上戴大花面具的女织对话接取。"
               "存档里没有这条任务记录，且女织已有死亡标签，本轮大概率接不到了，进游戏异闻日志确认"),
-    dict(kind="side", name="人偶中枢", quest="RenOuZhongShu", note="梦差密室开门进入"),
+    dict(kind="purple", name="人偶中枢 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
+         who="人偶中枢",
+         note="人偶试验场 BOSS 后开传送门 → 梦差密室 → 坐电梯下到人偶中枢，"
+              "遇见挂在百根丝线上的三眼人偶，睁开第 1 只眼。剩余第 2、3 只眼在大营和枷笼山"),
     dict(kind="side", name="狡兔三窟 ② 陆家村", quest="JiaoTuSanKu", branch="2",
          who="狡兔三窟",
          note="共 5 处藏匿点，小张分身：血色森林（飞贼营地旁）→ 陆家村 → 庞镇 → 梅谷湖 → 戏梦山庄竹林小径。"
@@ -115,9 +118,6 @@ TIMELINE = [
          who="幻术琵琶", note="失心村一带遇珍妖，询问琵琶"),
     dict(kind="purple", name="昆仑三杰 ① 接取", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="正道大营外门铃铛东北约 10 米"),
-    dict(kind="purple", name="传令者幻象",
-         note="紫色异闻 The Herald's Illusion；人偶试验场 BOSS 后进传送门开始，"
-              "通关给人偶舌头（开红房子的钥匙）。※存档无独立任务字段，以游戏内异闻日志为准"),
 
     # ==================== 阶段 4 · 庞镇 ====================
     dict(stage="庞镇", sub="死亡之镇 · 中枢枢纽"),
@@ -158,6 +158,9 @@ TIMELINE = [
 
     # ==================== 阶段 5 · 正道大营 ====================
     dict(stage="正道大营", sub="昆仑支柱 · 两个致命顺序"),
+    dict(kind="purple", name="人偶中枢 ② 第 2 只眼",
+         who="人偶中枢",
+         note="大营附近的传送门进三眼人偶领域，睁开第 2 只眼"),
     dict(kind="main", name="昆仑支柱", note="庞镇后街井底拿外门钥匙"),
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
          note="支路；掉校场钥匙 + 长柄金瓜/玉双环"),
@@ -196,6 +199,9 @@ TIMELINE = [
 
     # ==================== 阶段 7 · 枷笼山 ====================
     dict(stage="枷笼山", sub="进戏梦山庄前最后一段"),
+    dict(kind="purple", name="人偶中枢 ③ 第 3 只眼",
+         who="人偶中枢",
+         note="★第 3 只眼睁开时掉两件关键道具：人偶舌头（开红房子）与水晶人偶眼·阴（至高者前置）"),
     dict(kind="boss", name="昆仑叛教者 荒行子", ach="ACH_022"),
     dict(kind="boss", name="横刀 毕峰", ach="ACH_030"),
     dict(kind="item", name="无根仙露",
@@ -218,10 +224,9 @@ TIMELINE = [
     dict(stage="进戏梦山庄前", sub="单向门 · 过门枷笼山永久封锁"),
     dict(kind="purple", name="赤红庄园 · 开门击败炎茹", quest="HongFangZi", branch="1",
          note="★不是进溪谷就能去：入口在溪谷杀气塔底（已炸开），但要人偶舌头才开得了门。"
-              "舌头来自「传令者幻象」——陆家村人偶试验场 BOSS 后出现的传送门。"
-              "打完枷笼山荒行子才推得动，里面掉灭法面具"),
+              "舌头来自三眼人偶第 3 只眼（枷笼山）。打完枷笼山荒行子才推得动，里面掉灭法面具"),
     dict(kind="item", name="人偶舌头",
-         note="通关「传令者幻象」获得，红房子大门（一个没舌头的人偶）的钥匙"),
+         note="三眼人偶睁开第 3 只眼时掉落，红房子大门（一个没舌头的人偶）的钥匙"),
     dict(kind="boss", name="活人偶清道夫", ach="ACH_023", note="红房子链断则一起错过"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 4", quest="XueMaiJueXing", tp=("1", 3),
          who="血脉觉醒",
