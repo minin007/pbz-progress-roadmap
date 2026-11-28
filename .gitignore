@@ -39,3 +39,7 @@ quests_manual.md
 # 从小黑盒任务指南 mod 导出的目录（第三方数据）
 guide_catalog.json
 
+
+# 从游戏 QuestManager mod 导出的任务目录（第三方）
+quest_catalog_85.tsv
+

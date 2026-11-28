@@ -261,7 +261,10 @@ TIMELINE = [
     dict(kind="purple", name="梦差幻境 ② 第 2 只眼",
          who="梦差幻境",
          note="大营附近的传送门进三眼人偶领域，睁开第 2 只眼"),
-    dict(kind="main", name="正道大营", note="庞镇后街井底拿外门钥匙"),
+    dict(kind="main", name="正道大营",
+         note="★游戏内的任务类其实是 Demo-ZDDY（分类 Demo），不是正式主线 —— "
+              "正式主线里这一章叫『喋血之路』（MainCh3-DieXueZhiLu，血色森林蛇信蛇牙两座雕像）。"
+              "进大营：庞镇后街井底拿外门钥匙"),
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
          note="支路；掉校场钥匙 + 长柄金瓜 + 玉双环。本身也是个收集任务："
               "★集齐 6 朵七星弟子的记忆之花再去打（开地图追踪后键鼠按 V 开导航）"),
