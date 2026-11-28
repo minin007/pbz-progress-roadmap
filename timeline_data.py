@@ -159,7 +159,7 @@ TIMELINE = [
               "本处是陆家村这一站，第 1 处已在血色森林做完"),
     dict(kind="side", name="妙手空空 ② 陆家村段", quest="MiaoShouKongKong", branch="3-1",
          who="妙手空空", note="小张分身"),
-    dict(kind="purple", name="泣声何来 ③ 问珍妖", quest="QiShengHeLai", branch="3",
+    dict(kind="purple", name="泣声何来 ③ 问珍妖", tag="dfclk.珍妖.泣声何来",
          who="泣声何来",
          note="陆家村找珍妖交任务——『隐隐约约的哭声』和【幻术琵琶】都在她这交。"
               "珍妖指路：『弦者在北边的山中』，之后去枷笼山山顶的宗祠找哭声来源"),
@@ -167,7 +167,7 @@ TIMELINE = [
          who="湖心秘密", note="★真结局硬条件；老根头家一带开启"),
     dict(kind="purple", name="湖心秘密 ② 梦差幻境", quest="HuXinMiMi", branch="2",
          who="湖心秘密", note=""),
-    dict(kind="purple", name="幻术琵琶 ① 问珍妖", quest="HuanShuPiPa", branch="1",
+    dict(kind="purple", name="幻术琵琶 ① 问珍妖", tag="dfclk.珍妖.幻术琵琶",
          who="幻术琵琶",
          note="陆家村找珍妖问琵琶的事。珍妖同时管【幻术琵琶】和『隐隐约约的哭声』两条线，一次交完"),
     dict(kind="purple", name="昆仑三杰 ① 接取", quest="KunLunSanJie", infer=True,
