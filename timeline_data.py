@@ -25,7 +25,17 @@ TIMELINE = [
     dict(kind="main", name="钢铁与蒸汽", quest="MainCh1-2-GangTieJuTa",
          note="溪谷第二段主线，杀气塔一带"),
     dict(kind="boss", name="斧老大 彭猛", ach="ACH_014", note="主线必打"),
-    dict(kind="boss", name="新娘阿花", ach="ACH_015", note="可选首领，掉【血肉花】前置"),
+    dict(kind="boss", name="新娘阿花", ach="ACH_015",
+         note="★溪谷杀气塔一层最里面有密道通往她，打赢掉武器【红妆鬼斩】；"
+              "她身上的血肉花是玉儿线的关键前置"),
+    dict(kind="item", name="浑源经脉仪",
+         note="★神级饰品（加弹反与闪避判定）：溪谷杀气塔底，用杀气炉探火孔开关打开。"
+              "开关在杀气塔一层用完可以拆下来带走，在这里再用一次"),
+    dict(kind="item", name="古甲残片",
+         note="红房子传送点附近拾取。第一章进不去红房子，但这件在屋外就能拿"),
+    dict(kind="item", name="追命锁链",
+         note="第一章主线 BOSS 掉落。后面两处收集都要用它飞/勾："
+              "开端之地飞悬崖对面拿【正气凌然】，杀气塔底紫色宝箱拿黑石碎片 03"),
     dict(kind="boss", name="猎杀者 追命", ach="ACH_016", note="溪谷关底"),
     dict(kind="side", name="清理门户", quest="QingLiMenHu",
          note="驿站传送点屋顶的老弓手接取，完成得【影之武装·羽弓】。"
@@ -67,10 +77,16 @@ TIMELINE = [
     dict(kind="side", name="救死扶伤", quest="JiuSiFuShang", ach="ACH_038",
          note="飞贼营地接玉儿的支线，完成得饰品【静心小葫芦】；★打完白赤练就拿不到了"),
     dict(kind="side", name="白山秘闻 ① 接取 · 救孟小师妹", quest="BaiShanMiWen", branch="S1",
-         who="白山秘闻", note="兰兰接；白赤练前必须接"),
+         who="白山秘闻", note="飞贼营地桥上接取；★白赤练前必须接"),
     dict(kind="side", name="妙手空空 ① 森林段", quest="MiaoShouKongKong", branch="1-1",
-         who="妙手空空", note="小张三件，进陆家村前交清"),
-    dict(kind="side", name="盗亦有道", quest="DaoYiYouDao", note="滑溜手血书"),
+         who="妙手空空", note="飞贼营地旁攀爬进小张藏身处救他，领奖励（三件套算一个收集）；进陆家村前交清"),
+    dict(kind="side", name="盗亦有道", quest="DaoYiYouDao",
+         note="亡命徒陷阱左边篝火旁的敌人，击败得遗书；去飞贼营地交任务，"
+              "★对话答案就写在遗书上；打完白赤练拿不到"),
+    dict(kind="item", name="虚空记忆之花 ×6",
+         note="★白赤练的硬前提：集齐 6 朵才解锁 NPC 助战，才掉饰品【弦音护符】。"
+              "分布：铁狂场地后续通路右手边 → 遗冢地 → 遗冢地向下雾林石边 → "
+              "镜林深处前山崖 → 镜林深处传送点 → 三面幻境传送门中间"),
     dict(kind="boss", name="双蛇夫人 白赤练", ach="ACH_018",
          boss=["BP_Monster_ChiLian", "BP_Monster_ChiLian_P2"],
          note="★全游戏最大截止点，打完溪谷+森林的友好 NPC 变怪面"),
@@ -80,7 +96,8 @@ TIMELINE = [
          who="血脉觉醒", note="血色森林龙柱铃铛，镜林红光洞窟内"),
     dict(kind="item", name="猎手链镰", note="龙柱 2 和龙柱 5 的开门钥匙，没有就进不去"),
     dict(kind="side", name="榕树之心 ① 血色森林", quest="RongShuZhiXin", tp=("1", 0),
-         who="榕树之心", note="虚空幻象第二战后自动接"),
+         who="榕树之心",
+         note="地图右下角「迷雾消散处」传送点，跳下山崖进湖，与榕树互动进挑战场，打赢得榕树之心"),
 
     # ==================== 阶段 3 · 陆家村 ====================
     dict(stage="陆家村", sub="无心的残余 · 当前主线"),
@@ -121,7 +138,17 @@ TIMELINE = [
     dict(kind="item", name="杀气琥珀 02",
          note="三人偶水井传送点后方断桥处，跳下桥右转有 NPC。"
               "★一定要先跟 NPC 对话，再去前面杀小怪拿记忆玫瑰，回来再对话；先杀怪会卡 BUG 拿不到"),
-    dict(kind="purple", name="人偶中枢 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
+    dict(kind="item", name="萤火意识之花 ×6",
+         tag="ljc.萤火意识之花.6",
+         note="★真结局支线的前置。位置：兰公子藏身处右侧木板跳下 → 三人偶水井边断桥跳下左转溪流尽头 → "
+              "大廊桥附近斧劈门处 → 机关巨怪残骸进屋跳缺口 → 大廊桥过桥右手房子梯子下去 → 幽蓝萤火之庙庙里"),
+    dict(kind="boss", name="隐藏 BOSS 操偶师 荡秽", tag="ljc.击杀.荡秽",
+         note="集齐 6 朵萤火意识之花后，从幽蓝萤火之庙右侧进入隐藏区域；打赢掉武器【操偶铃铛】，"
+              "并正式开启陆家村的挑战地点"),
+    dict(kind="boss", name="挑战地点 · 颜如",
+         note="★关乎真结局：陆家村地图最上方的梯田里，边上有个红色稻草人，"
+              "互动后进入试炼场，BOSS 是颜如"),
+    dict(kind="side", name="人偶中枢 ① 第 1 只眼", tag="rozs.人偶中枢.1只眼喊话",
          who="人偶中枢",
          note="人偶试验场 BOSS 后开传送门 → 梦差密室 → 坐电梯下到人偶中枢，"
               "遇见挂在百根丝线上的三眼人偶，睁开第 1 只眼。剩余第 2、3 只眼在大营和枷笼山"),
@@ -155,10 +182,27 @@ TIMELINE = [
          note="后街乘凉处往前，经过圣母像供奉点后的小巷；"
               "★先杀背大罐子的自爆怪，它最后自爆会把掉落的黑石碎片炸没"),
     dict(kind="side", name="勿相忘", note="★市集三楼；别先打疯婆子奎艳艳"),
-    dict(kind="side", name="道剑佛心", note="幻鬼酒馆；青铜剑铸魂"),
-    dict(kind="side", name="头牌花旦"), dict(kind="side", name="方块"),
-    dict(kind="side", name="相煎何急"), dict(kind="side", name="慈母心"),
-    dict(kind="side", name="再会兄长", note="黄家大宅；钥匙找牛掌柜"),
+    dict(kind="side", name="道剑佛心",
+         note="幻鬼酒馆接取。天玄青铜剑铸魂：青蛇屋附近用锁链上房顶后爬梯，"
+              "穿过很多罐子的地下，出口跳下去附近铁炉互动；苦叶寺珠串铸魂后续在酒馆交"),
+    dict(kind="side", name="头牌花旦",
+         note="幻鬼酒馆里四个舞女对话后接取，跟指引去天香阁顶层与跳舞红衣女子互动拿道具，回酒馆交"),
+    dict(kind="side", name="方块", note="幻鬼酒馆接取"),
+    dict(kind="side", name="相煎何急",
+         note="舞狮馆大门附近石桥旁，拾取记忆之花时接取"),
+    dict(kind="side", name="慈母心",
+         note="后山凉亭向前，沿悬崖屋顶绕行，途中紫色宝箱里有地窖钥匙、宝箱下面是记忆之花；"
+              "拾花即触发支线，后续到老根头家传送点附近地窖用钥匙开门"),
+    dict(kind="side", name="再会兄长",
+         note="幻鬼酒馆里坐椅子上的胖掌柜对话接取，拿到黄家大寨钥匙；"
+              "去大寨搜四个碎片合成，回来再跟他对话推进"),
+    dict(kind="item", name="烈焰狮头",
+         note="★庞镇探索核心：舞狮馆内用游龙头灭火拿到狮头铸魂，修好后可以点燃各地路障。"
+              "后山的路障在戏声缥缈的水塘传送点附近；不开路障进不了后山"),
+    dict(kind="boss", name="挑战地点 · 湖心秘密",
+         note="老根头家传送点向前走左转，路中心有个稻草人、周围一圈黄色符咒，互动进 BOSS 战"),
+    dict(kind="boss", name="挑战地点 · 大榕树",
+         note="青蛇屋传送点出发不过桥，从左边跳下到水行帮主 BOSS 场地，打完继续往水里走就是榕树"),
     dict(kind="boss", name="女妖 骨婉约", note="掉正道大营外门钥匙"),
     dict(kind="side", name="大黄 ② 庞镇找狗", quest="DaHuang", branch="1",
          who="大黄",
@@ -193,7 +237,14 @@ TIMELINE = [
          note="大营附近的传送门进三眼人偶领域，睁开第 2 只眼"),
     dict(kind="main", name="昆仑支柱", note="庞镇后街井底拿外门钥匙"),
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
-         note="支路；掉校场钥匙 + 长柄金瓜/玉双环"),
+         note="支路；掉校场钥匙 + 长柄金瓜 + 玉双环。本身也是个收集任务："
+              "★集齐 6 朵七星弟子的记忆之花再去打（开地图追踪后键鼠按 V 开导航）"),
+    dict(kind="boss", name="挑战地点 · 大榕树（夕阳小径）",
+         note="夕阳小径传送点向前一点，右手边有锁链互动点，勾上去就是。"
+              "★打之前先把附近的东西捡了，榕树倒了就捡不了"),
+    dict(kind="item", name="长柄金瓜",
+         note="主线掉落。用途：砸开大营里几处特殊地板——夕阳小径旁的杀气琥珀 01、"
+              "巨锤客旁的地道（进去出来就是跑图的白点位置）"),
     dict(kind="side", name="白山秘闻 ② 收尾", quest="BaiShanMiWen", branch="PBZQuestBranch_4",
          who="白山秘闻", ach="ACH_034",
          note="★顺序死记：先把白山秘闻做完，再进校场打剑偶玉壁。"
@@ -215,6 +266,8 @@ TIMELINE = [
     # ==================== 阶段 6 · 梅谷湖 ====================
     dict(stage="梅谷湖", sub="杀气驱动船 · 真结局主战场"),
     dict(kind="main", name="杀气驱动船", note="紫色异闻 Sha-Chi Powered Boat"),
+    dict(kind="item", name="杀气塔下部通道",
+         note="★只能坐船去，走陆地到不了。梅谷湖唯一需要开船才能到的区域"),
     dict(kind="purple", name="虚荣之诱", note="紫色异闻 Allure of Vanity"),
     dict(kind="boss", name="风雪刀客", ach="ACH_025"),
     dict(kind="boss", name="游龙 / 烟千岁 / 独眼弓客", ach="ACH_028", note="独步烟波"),
@@ -236,35 +289,64 @@ TIMELINE = [
     dict(kind="purple", name="人偶中枢 ③ 第 3 只眼",
          who="人偶中枢",
          note="★第 3 只眼睁开时掉两件关键道具：人偶舌头（开红房子）与水晶人偶眼·阴（至高者前置）"),
-    dict(kind="boss", name="昆仑叛教者 荒行子", ach="ACH_022"),
-    dict(kind="boss", name="横刀 毕峰", ach="ACH_030"),
+    dict(kind="item", name="白山密令",
+         note="初入枷笼山，道路右手边遇到一个女侠，对话后离开走一段会听到她叫你，回去就能拿"),
+    dict(kind="side", name="山门前初见小翠爷爷", note="枷笼山入口，第一个要对话的人"),
+    dict(kind="side", name="遇见力者 · 救笼中男人",
+         note="打到力者时，先把旁边笼子里的人救出来，给饰品【绝望护符】。★必须在横刀前救"),
+    dict(kind="side", name="救拿酒罐子的 NPC", note="触发支线【横刀】。★必须在横刀 BOSS 前救"),
+    dict(kind="side", name="放下笼子救柳义", note="触发支线【英雄悲歌】。★必须在横刀 BOSS 前救"),
+    dict(kind="boss", name="横刀 毕峰", ach="ACH_030",
+         note="★关键节点 1：打之前确保前面笼子里的人全都救出来了 —— 小翠爷爷、力者旁的男人、"
+              "拿酒罐子的 NPC、空中的柳义。漏一个就整条支线错过"),
     dict(kind="item", name="无根仙露",
          note="★横刀·毕峰战场走左侧岩石上的楼梯（凉亭后的石头上）。这是陆三迁唯一的解药"),
-    dict(kind="item", name="脱落的牢笼拉杆", note="枷笼山，放下关陆三迁的第三个笼子；和仙露一起收"),
-    dict(kind="item", name="粗糙心", note="枷笼山大门口对话完获得，拿到才能摸铃铛"),
+    dict(kind="item", name="脱落的牢笼拉杆",
+         note="横刀战场附近破屋/笼子里拿，后面放橙色光点的笼子要用它，笼内是【英雄悲歌】的任务道具"),
+    dict(kind="side", name="交付【横刀】", note="打完横刀回去交任务"),
+    dict(kind="side", name="开门 · 与小翠爷爷二次对话", note="打开山门后找小翠爷爷再谈一次"),
+    dict(kind="side", name="推倒大树 · 救虚弱男子",
+         note="涉及支线【勿相忘】；接取点在庞镇市集传送点附近，幻术琵琶破除障碍的屋内 3 楼。"
+              "★必须在疯婆子 BOSS 前把大树推倒、人救出来"),
+    dict(kind="side", name="铁面 · 接取赎罪名单",
+         note="遇到头疼欲裂的铁面；先跟后面女子对话，再回来跟他多谈几次才能接"),
+    dict(kind="boss", name="疯婆子",
+         note="★关键节点 2：打之前必须已经（1）与小翠爷爷二次对话（2）推倒大树救出虚弱男子"),
     dict(kind="side", name="小翠 ② 枷笼山 · 救陆三迁", quest="XiaoCui", branch="2",
          who="小翠",
-         note="★顺序死板：先拿无根仙露 → 开门对话陆三迁 → 放笼子交仙露。"
-              "中途跑去交别的任务（比如墨迹子的剑）他会渴死在笼里，任务直接断"),
-    dict(kind="side", name="英雄悲歌", note="★掉影之武装【墨血无痕】"),
-    dict(kind="side", name="赎罪名单", note="★最终必须选『这样并不能洗去你的罪孽』"),
-    dict(kind="side", name="白雪儿", note="★依赖赎罪名单选对，否则不出现"),
+         note="★顺序死板：拿无根仙露 → 开门对话 → 放笼子交仙露。不给仙露这条线直接断。"
+              "推荐提前存档：有概率卡 BUG 卡在半空或摔死，白白错过"),
+    dict(kind="item", name="粗糙煌心",
+         note="推进【小翠】支线，在圣母娘娘宗祠再遇小翠爷爷时获得；拿到才能摸铃铛"),
+    dict(kind="item", name="绝地求生令", note="圣母娘娘宗祠内，荒行子记忆之花旁边"),
+    dict(kind="side", name="英雄悲歌", note="★拉杆放下笼子拿任务道具，交付后掉影之武装【墨雪无痕】"),
+    dict(kind="side", name="赎罪名单",
+         note="★关键节点 3：最终必须选『并不能洗去你的罪孽』，选错白雪儿不出现"),
+    dict(kind="side", name="白雪儿", note="★赎罪名单选对后才出现，接完去庞镇完成"),
+    dict(kind="boss", name="昆仑叛教者 荒行子", ach="ACH_022"),
     dict(kind="purple", name="昆仑三杰 ⑤ 荒行子", quest="KunLunSanJie", infer=True,
          who="昆仑三杰", note="任务收尾"),
     dict(kind="side", name="榕树之心 ⑤ 枷笼山", quest="RongShuZhiXin", tp=("1", 4),
-         who="榕树之心", ach="ACH_040", note="★进戏梦山庄后本区封锁"),
+         who="榕树之心", ach="ACH_040",
+         note="主线必经之路上就能看到大榕树，互动即完成。★商店里还能买两颗，"
+              "天赋树点不齐大概就是没买。★进戏梦山庄后本区封锁"),
 
     # ==================== 闸口 ====================
     dict(stage="进戏梦山庄前", sub="单向门 · 过门枷笼山永久封锁"),
     dict(kind="purple", name="赤红庄园 · 开门击败炎茹", quest="HongFangZi", branch="1",
          note="★不是进溪谷就能去：入口在溪谷杀气塔底（已炸开），但要人偶舌头才开得了门。"
-              "舌头来自三眼人偶第 3 只眼（枷笼山）。打完枷笼山荒行子才推得动，里面掉灭法面具"),
+              "舌头来自三眼人偶第 3 只眼（枷笼山）。★枷笼山打完才推得动。"
+              "里面是【湖心秘密】的最后一张灭法面具，打完悲泣溪谷完成度可到 100%"),
     dict(kind="item", name="人偶舌头",
          note="三眼人偶睁开第 3 只眼时掉落，红房子大门（一个没舌头的人偶）的钥匙"),
     dict(kind="boss", name="活人偶清道夫", ach="ACH_023", note="红房子链断则一起错过"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 4", quest="XueMaiJueXing", tp=("1", 3),
          who="血脉觉醒",
          note="梅谷湖 · 幻术师遗迹（四护法之镜）。★要回梅谷湖，且需集齐 4 张灭法面具 —— 所以排在红房子之后"),
+    dict(kind="gate", name="梅谷湖雪山 · 开门",
+         note="★集齐 4 张灭法面具才能进（3 张来自各属性稻草人挑战，第 4 张在红房子）。"
+              "★区域内部不能传送，走之前把每个铃铛范围的东西清干净再往前，"
+              "漏了只能退回最初铃铛重走一遍"),
     dict(kind="gate", name="青蛇屋蛇首机关",
          note="★开门前回头确认：上面所有跨区线都清了没有"),
 
@@ -272,19 +354,37 @@ TIMELINE = [
     dict(stage="戏梦山庄", sub="碧血照重明 · 单向推进"),
     dict(kind="main", name="碧血照重明", note="穿过山庄"),
     dict(kind="boss", name="虎炮 雷当", ach="ACH_024"),
+    dict(kind="side", name="妙手空空 · 山庄段", quest="MiaoShouKongKong", branch="4",
+         who="妙手空空",
+         note="★收集品一定要交给戏梦山庄的小张！交给别处的小张有 bug，拿不到对应奖励（月雷华灯）"),
     dict(kind="side", name="隔绝楔子 ③ 冰雪森林段", quest="GeJueXieZi", branch="3",
          who="隔绝楔子", note="山庄之后森林结冰，回血色森林杀气塔交第三块"),
+    dict(kind="boss", name="雪后血色森林 · 三面魔偶",
+         note="★进断魂山前先去血色森林：推进山庄后会解锁雪后赤色森林，白赤练原位置出现三面魔偶。"
+              "★★必须用炽刃（长形黑伤铸魂）打，不用就任务失败；先去见少主 3 人再打会有额外助战"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 5", quest="XueMaiJueXing", tp=("1", 4),
          who="血脉觉醒", ach="ACH_033",
-         note="★幻境庄园（Mirage Estate）带顶走廊铃铛附近；进断魂山「最后的钟声」前必须完成，完成即解锁成就"),
+         note="★幻境庄园（Mirage Estate）：连廊传送点沿右边连廊一直走，尽头断开处有钩锁，"
+              "勾过去一直走就是龙柱。进断魂山「最后的钟声」前必须完成，涉及真结局"),
+    dict(kind="item", name="傩面碎片 喜 / 怒 / 哀",
+         note="傩面戏台传送点旁有个老头，集齐三块碎片找他合成拿饰品【百相傩面】。★任务没有任何提示"),
 
     # ==================== 阶段 9 · 断魂山 ====================
     dict(stage="断魂山", sub="霜雪正堪行 · 终局"),
+    dict(kind="gate", name="进断魂山前 · 最后清点",
+         note="★两道硬门槛：（1）隔绝楔子三个杀气塔的浑源石全都交给鬼差，否则接不到后续支线、"
+              "少一个铸魂材料；（2）支线【小翠】的后续——最后的正道营地传送点附近找陆解远对话。"
+              "两条都办完再进，进去就出不来"),
     dict(kind="main", name="霜雪正堪行", note="★最后的钟声，进去就出不来"),
-    dict(kind="boss", name="力者 + 锯者", ach="ACH_026"),
+    dict(kind="boss", name="力者 + 锯者", ach="ACH_026",
+         note="★打之前先找陆解远对话（最后的正道营地传送点附近），不对话少一个铸魂材料"),
     dict(kind="boss", name="三大鬼差", ach="ACH_031"),
     dict(kind="boss", name="蒙花", ach="ACH_027", note="普通结局最终 Boss"),
     dict(kind="side", name="隔绝楔子 ④ 收尾", quest="GeJueXieZi", branch="S2",
          who="隔绝楔子", ach="ACH_037", note="断魂山道最后一次见鬼差"),
+    dict(kind="gate", name="结局分支 · 听虚空怎么说",
+         note="进最终结局地点前，虚空会提示未完成的事："
+              "『已经做好完全准备』→ 真结局；『有很重要的事没完成』→ 湮灭；"
+              "『你自己的事情解决了吗』→ 龙吟。全成就的话不需要打多个结局"),
     dict(kind="ach", name="真结局 昭昭心与血", ach="ACH_013", note="全部紫色异闻 + 5 龙柱"),
 ]
