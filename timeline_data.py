@@ -37,9 +37,7 @@ TIMELINE = [
     dict(kind="purple", name="泣声何来 ① 听哭声接取", quest="QiShengHeLai", branch="1",
          who="泣声何来", note="沿溪水前进听到女子哭声，接取点"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 1", quest="XueMaiJueXing", tp=("1", 0),
-         who="血脉觉醒", note="溪谷龙柱铃铛"),
-    dict(kind="purple", name="血脉觉醒 · 龙柱 2", quest="XueMaiJueXing", tp=("1", 1),
-         who="血脉觉醒", note="溪谷龙柱铃铛"),
+         who="血脉觉醒", note="悲泣溪谷龙柱铃铛"),
 
     # ==================== 阶段 2 · 血色森林 ====================
     dict(stage="血色森林", sub="林中杀机 · 白赤练是最大截止点"),
@@ -64,8 +62,8 @@ TIMELINE = [
          note="★全游戏最大截止点，打完溪谷+森林的友好 NPC 变怪面"),
     dict(kind="purple", name="泣声何来 ② 森林哭声", quest="QiShengHeLai", branch="2",
          who="泣声何来", note="推进森林时再听到哭声，导航点与关底首领重合"),
-    dict(kind="purple", name="血脉觉醒 · 龙柱 3", quest="XueMaiJueXing", tp=("1", 2),
-         who="血脉觉醒", note="镜林龙柱，红光洞窟内"),
+    dict(kind="purple", name="血脉觉醒 · 龙柱 2", quest="XueMaiJueXing", tp=("1", 1),
+         who="血脉觉醒", note="血色森林龙柱铃铛，镜林红光洞窟内"),
     dict(kind="side", name="榕树之心 ① 血色森林", quest="RongShuZhiXin", tp=("1", 0),
          who="榕树之心", note="虚空幻象第二战后自动接"),
 
@@ -170,10 +168,12 @@ TIMELINE = [
          who="妙手空空", note=""),
     dict(kind="side", name="榕树之心 ④ 梅谷湖", quest="RongShuZhiXin", tp=("1", 3),
          who="榕树之心", note=""),
+    dict(kind="purple", name="血脉觉醒 · 龙柱 3", quest="XueMaiJueXing", tp=("1", 2),
+         who="血脉觉醒", note="※后三根所在图未逐一确认，按顺序推定；梅谷湖幻术师遗迹是龙柱线终点"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 4", quest="XueMaiJueXing", tp=("1", 3),
-         who="血脉觉醒", note=""),
+         who="血脉觉醒", note="※位置待确认"),
     dict(kind="purple", name="血脉觉醒 · 龙柱 5", quest="XueMaiJueXing", tp=("1", 4),
-         who="血脉觉醒", ach="ACH_033", note="★真结局硬条件"),
+         who="血脉觉醒", ach="ACH_033", note="★真结局硬条件；第 5 根完成后解锁成就"),
 
     # ==================== 阶段 7 · 枷笼山 ====================
     dict(stage="枷笼山", sub="进戏梦山庄前最后一段"),
