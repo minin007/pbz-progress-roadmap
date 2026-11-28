@@ -22,7 +22,7 @@ TIMELINE = [
     dict(stage="悲泣溪谷", sub="开局 · 逆流而上"),
     dict(kind="main", name="逆流而上", quest="MainCh1-NiLiuErShang",
          note="摆脱官道追兵 → 借道驿站 → 穿瀑布山洞"),
-    dict(kind="main", name="钢铁与蒸汽", quest="MainCh1-2-GangTieJuTa",
+    dict(kind="main", name="钢铁巨塔", quest="MainCh1-2-GangTieJuTa",
          note="溪谷第二段主线，杀气塔一带"),
     dict(kind="boss", name="斧老大 彭猛", ach="ACH_014", note="主线必打"),
     dict(kind="boss", name="新娘阿花", ach="ACH_015",
@@ -61,8 +61,8 @@ TIMELINE = [
          who="血脉觉醒", note="悲泣溪谷龙柱铃铛"),
 
     # ==================== 阶段 2 · 血色森林 ====================
-    dict(stage="血色森林", sub="林中杀机 · 白赤练是最大截止点"),
-    dict(kind="main", name="林中杀机", quest="MainCh1-LinZhongShaJi",
+    dict(stage="血色森林", sub="林中血，镜中蛇 · 白赤练是最大截止点"),
+    dict(kind="main", name="林中血，镜中蛇", quest="MainCh1-LinZhongShaJi",
          note="含虚空的幻象、蛇之倒影"),
     dict(kind="boss", name="剑痴 花千笑", ach="ACH_017", note="森林开场"),
     dict(kind="purple", name="虚空幻象", quest="XuKongHuanXiang", note="紫色异闻 Illusion of Inanis"),
@@ -100,8 +100,8 @@ TIMELINE = [
          note="地图右下角「迷雾消散处」传送点，跳下山崖进湖，与榕树互动进挑战场，打赢得榕树之心"),
 
     # ==================== 阶段 3 · 陆家村 ====================
-    dict(stage="陆家村", sub="无心的残余 · 当前主线"),
-    dict(kind="main", name="无心的残余", quest="MainCh1-ShiXinCun", note="当前主线，分支 5 进行中"),
+    dict(stage="陆家村", sub="失心村 · 当前主线"),
+    dict(kind="main", name="失心村", quest="MainCh1-ShiXinCun", note="当前主线，分支 5 进行中"),
     dict(kind="side", name="归途 ① 接取 · 汇报通道", quest="GuiTu", branch="1",
          who="归途", note="老根头；★进庞镇前必须做到这步"),
     dict(kind="side", name="归途 ② 通道已开", quest="GuiTu", branch="2",
@@ -174,8 +174,9 @@ TIMELINE = [
          who="昆仑三杰", note="正道大营外门铃铛东北约 10 米"),
 
     # ==================== 阶段 4 · 庞镇 ====================
-    dict(stage="庞镇", sub="死亡之镇 · 中枢枢纽"),
-    dict(kind="main", name="死亡之镇 / 心之轨迹", note="下一张主线"),
+    dict(stage="庞镇", sub="死镇 · 中枢枢纽"),
+    dict(kind="main", name="死镇", note="庞镇主线，进镇后推进"),
+    dict(kind="main", name="心之踪迹", note="紧接死镇的主线"),
     dict(kind="boss", name="舞狮尊主 烈焰", ach="ACH_020"),
     dict(kind="side", name="不灭侠胆", 
          note="幻鬼酒馆找紫衣头领接取。推图会遇到绿色血条的正道统领友军"
@@ -241,11 +242,11 @@ TIMELINE = [
          who="榕树之心", note=""),
 
     # ==================== 阶段 5 · 正道大营 ====================
-    dict(stage="正道大营", sub="昆仑支柱 · 两个致命顺序"),
+    dict(stage="正道大营", sub="主线同名 · 两个致命顺序"),
     dict(kind="purple", name="人偶中枢 ② 第 2 只眼",
          who="人偶中枢",
          note="大营附近的传送门进三眼人偶领域，睁开第 2 只眼"),
-    dict(kind="main", name="昆仑支柱", note="庞镇后街井底拿外门钥匙"),
+    dict(kind="main", name="正道大营", note="庞镇后街井底拿外门钥匙"),
     dict(kind="boss", name="七星剑阵 大师兄", ach="ACH_021",
          note="支路；掉校场钥匙 + 长柄金瓜 + 玉双环。本身也是个收集任务："
               "★集齐 6 朵七星弟子的记忆之花再去打（开地图追踪后键鼠按 V 开导航）"),
@@ -272,10 +273,10 @@ TIMELINE = [
          who="榕树之心", note="人面榕树，进大营后台阶上山崖"),
 
     # ==================== 阶段 6 · 梅谷湖 ====================
-    dict(stage="梅谷湖", sub="杀气驱动船 · 真结局主战场"),
+    dict(stage="梅谷湖", sub="机关船 · 真结局主战场"),
     dict(kind="side", name="妙手空空 ④ 梅谷湖段", quest="MiaoShouKongKong", branch="5-1",
          who="妙手空空", note="梅谷村小张藏身处；这边只能拿到部分宝藏，其余要后面的剧情"),
-    dict(kind="main", name="杀气驱动船", note="紫色异闻 Sha-Chi Powered Boat"),
+    dict(kind="main", name="机关船", note="紫色异闻 Sha-Chi Powered Boat"),
     dict(kind="item", name="杀气塔下部通道",
          note="★只能坐船去，走陆地到不了。梅谷湖唯一需要开船才能到的区域"),
     dict(kind="purple", name="虚荣之诱", note="紫色异闻 Allure of Vanity"),
@@ -288,7 +289,7 @@ TIMELINE = [
     dict(kind="side", name="榕树之心 ④ 梅谷湖", quest="RongShuZhiXin", tp=("1", 3),
          who="榕树之心", note=""),
     dict(kind="purple", name="血脉觉醒 · 龙柱 3", quest="XueMaiJueXing", tp=("1", 2),
-         who="血脉觉醒", note="梅谷湖 · 湖中龙柱船坞（外岛），乘杀气驱动船往东"),
+         who="血脉觉醒", note="梅谷湖 · 湖中龙柱船坞（外岛），乘机关船往东"),
 
     # ==================== 阶段 7 · 枷笼山 ====================
     dict(stage="枷笼山", sub="进戏梦山庄前最后一段"),
@@ -380,12 +381,13 @@ TIMELINE = [
          note="傩面戏台传送点旁有个老头，集齐三块碎片找他合成拿饰品【百相傩面】。★任务没有任何提示"),
 
     # ==================== 阶段 9 · 断魂山 ====================
-    dict(stage="断魂山", sub="霜雪正堪行 · 终局"),
+    dict(stage="断魂山", sub="断魂 / 破局 · 终局"),
     dict(kind="gate", name="进断魂山前 · 最后清点",
          note="★两道硬门槛：（1）隔绝楔子三个杀气塔的浑源石全都交给鬼差，否则接不到后续支线、"
               "少一个铸魂材料；（2）支线【小翠】的后续——最后的正道营地传送点附近找陆解远对话。"
               "两条都办完再进，进去就出不来"),
-    dict(kind="main", name="霜雪正堪行", note="★最后的钟声，进去就出不来"),
+    dict(kind="main", name="断魂", note="★最后的钟声，进去就出不来"),
+    dict(kind="main", name="破局", note="断魂之后的主线收尾"),
     dict(kind="boss", name="力者 + 锯者", ach="ACH_026",
          note="★打之前先找陆解远对话（最后的正道营地传送点附近），不对话少一个铸魂材料"),
     dict(kind="boss", name="三大鬼差", ach="ACH_031"),
