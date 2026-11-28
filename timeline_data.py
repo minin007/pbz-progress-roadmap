@@ -160,7 +160,10 @@ TIMELINE = [
     dict(kind="side", name="妙手空空 ② 陆家村段", quest="MiaoShouKongKong", branch="3-1",
          who="妙手空空", note="小张分身"),
     dict(kind="purple", name="泣声何来 ③ 问珠儿", quest="QiShengHeLai", branch="3",
-         who="泣声何来", note="珠儿推测「和弦」想指路，指向梅谷湖东北"),
+         who="泣声何来",
+         note="陆家村这段有两件事：① 沿主路拾到『珍妖』触发 CG，解锁饰品强化系统；"
+              "② 找锻造坊的珠儿聊哭声，选「关于隐约的哭泣声」，她推测和弦想指路、指向梅谷湖东北。"
+              "※珍妖是拾取物，珠儿才是 NPC，别混"),
     dict(kind="purple", name="湖心秘密 ① 拾蓝色记忆之花", quest="HuXinMiMi", branch="1",
          who="湖心秘密", note="★真结局硬条件；老根头家一带开启"),
     dict(kind="purple", name="湖心秘密 ② 梦差幻境", quest="HuXinMiMi", branch="2",
