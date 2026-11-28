@@ -321,6 +321,53 @@ def next_actions(rows):
 MARK = {"done": "✅", "active": "▶️", "locked": "❌", "todo": "⬜", "item": "🎒"}
 
 
+def cross_region_lines(rows):
+    """按 who 分组的跨区任务线；单节点的线不算（会显示成 1/1 完成，误导）。"""
+    order, groups = [], {}
+    for r in rows:
+        if r["type"] != "node" or not r.get("who"):
+            continue
+        w = r["who"]
+        if w not in groups:
+            order.append(w)
+            groups[w] = []
+        groups[w].append(r)
+    return [(w, groups[w]) for w in order if len(groups[w]) >= 2]
+
+
+def render_lines_html(rows) -> str:
+    """跨区任务线的动态视图：每一环带地图和状态，断在第几环一目了然。"""
+    lines = cross_region_lines(rows)
+    if not lines:
+        return ""
+    cards = []
+    for who, steps in lines:
+        done = sum(1 for s in steps if s["code"] == "done")
+        brk = next((i for i, s in enumerate(steps) if s["code"] != "done"), None)
+        if brk is None:
+            state, tone = "全部完成", "done"
+        elif steps[brk]["code"] == "locked":
+            state, tone = f"断在第 {brk + 1} 环（已错过）", "locked"
+        elif steps[brk]["code"] == "active":
+            state, tone = f"进行到第 {brk + 1} 环", "active"
+        else:
+            state, tone = f"下一步：第 {brk + 1} 环", "todo"
+        seg = "".join(
+            f'<li class="{s["code"]}"><i>{s.get("map") or "—"}</i>{s["name"]}</li>'
+            for s in steps)
+        cards.append(
+            f'<div class="line">'
+            f'<div class="lh"><b>{who}</b>'
+            f'<span class="prog">{done}/{len(steps)} · <em class="{tone}">{state}</em></span></div>'
+            f'<ol class="steps">{seg}</ol></div>')
+    return (
+        '<section class="lines-wrap">'
+        '<h2>跨区任务线</h2>'
+        f'<p class="cap">{len(lines)} 条跨地图的线，每一环挂在地图上；'
+        '断在第几环、下一步该去哪，跟着存档实时算。</p>'
+        f'<div class="lines">{"".join(cards)}</div></section>')
+
+
 def render_md(rows, s) -> str:
     todo, cur = next_actions(rows)
     out = ["# 影之刃零 · 进度时间线", "",
@@ -386,21 +433,7 @@ def render_html(rows, s) -> str:
       </div>""")
 
     chips = "".join(f'<li class="{t["code"]}">{MARK[t["code"]]} {t["name"]}</li>' for t in todo)
-
-    # 把跨区任务线图内嵌进来（base64），HTML 自包含，发给别人也不会丢图
-    import base64
-    png = ROOT / "roadmap.png"
-    if png.is_file():
-        b64 = base64.b64encode(png.read_bytes()).decode("ascii")
-        lines_html = (
-            '<section class="lines-wrap">'
-            '<h2>跨区任务线</h2>'
-            '<p class="cap">12 条跨地图的线，每一步钉在它发生的地图；断在第几环一眼看得出。</p>'
-            f'<img class="lines" alt="跨区任务线" src="data:image/png;base64,{b64}">'
-            '</section>')
-    else:
-        lines_html = ('<section class="lines-wrap"><p class="cap">'
-                      '（roadmap.png 还没生成，先运行 python render_png.py）</p></section>')
+    lines_html = render_lines_html(rows)
 
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
@@ -427,7 +460,22 @@ h1 small{{color:var(--dim);font-size:12px;font-weight:400;margin-left:8px}}
 .lines-wrap{{max-width:1180px;margin:0 auto;padding:20px 22px 2px}}
 .lines-wrap h2{{margin:0 0 3px;font-size:15px;letter-spacing:.04em;color:#c9b177;font-weight:600}}
 .lines-wrap .cap{{margin:0 0 10px;font-size:11px;color:#6d665c}}
-.lines{{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:4px;background:#15120f}}
+.lines{{display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(500px,1fr))}}
+.line{{background:#171411;border:1px solid var(--line);border-radius:5px;padding:9px 11px}}
+.lh{{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:7px}}
+.lh b{{font-size:13px;letter-spacing:.02em}}
+.prog{{font-size:10.5px;color:#6d665c;font-variant-numeric:tabular-nums;white-space:nowrap}}
+.prog em{{font-style:normal}}
+.prog em.done{{color:#4e8a68}} .prog em.active{{color:#c98a34}}
+.prog em.locked{{color:#c96a6d}} .prog em.todo{{color:#8b8479}}
+.steps{{list-style:none;display:flex;gap:5px;flex-wrap:wrap;margin:0;padding:0}}
+.steps li{{font-size:11px;padding:3px 7px 4px;border-radius:3px;
+ border:1px solid #2e2a24;background:#1d1a16;color:#9a938a;line-height:1.35}}
+.steps li i{{display:block;font-style:normal;font-size:9px;opacity:.65;margin-bottom:1px}}
+.steps li.done{{border-color:#2f5743;background:#152119;color:#a8cbb8}}
+.steps li.active{{border-color:#6b4f22;background:#241c11;color:#e0b070}}
+.steps li.locked{{border-color:#5e2c2f;background:#221515;color:#d08286}}
+.steps li.item{{border-color:#2b4a6b;background:#131b24;color:#8fb6dd}}
 
 .table{{max-width:1180px;margin:0 auto;padding:0 22px 70px}}
 .head,.tl{{display:grid;grid-template-columns:44px 52px 84px minmax(220px,1fr) minmax(160px,240px);
