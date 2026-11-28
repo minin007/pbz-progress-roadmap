@@ -169,11 +169,7 @@ TIMELINE = [
     dict(kind="side", name="榕树之心 ④ 梅谷湖", quest="RongShuZhiXin", tp=("1", 3),
          who="榕树之心", note=""),
     dict(kind="purple", name="血脉觉醒 · 龙柱 3", quest="XueMaiJueXing", tp=("1", 2),
-         who="血脉觉醒", note="※后三根所在图未逐一确认，按顺序推定；梅谷湖幻术师遗迹是龙柱线终点"),
-    dict(kind="purple", name="血脉觉醒 · 龙柱 4", quest="XueMaiJueXing", tp=("1", 3),
-         who="血脉觉醒", note="※位置待确认"),
-    dict(kind="purple", name="血脉觉醒 · 龙柱 5", quest="XueMaiJueXing", tp=("1", 4),
-         who="血脉觉醒", ach="ACH_033", note="★真结局硬条件；第 5 根完成后解锁成就"),
+         who="血脉觉醒", note="梅谷湖 · 湖中龙柱船坞（外岛），乘杀气驱动船往东"),
 
     # ==================== 阶段 7 · 枷笼山 ====================
     dict(stage="枷笼山", sub="进戏梦山庄前最后一段"),
@@ -195,6 +191,9 @@ TIMELINE = [
               "舌头来自「传令者幻象」——陆家村人偶试验场 BOSS 后出现的传送门。"
               "打完枷笼山荒行子才推得动，里面掉灭法面具"),
     dict(kind="boss", name="活人偶清道夫", ach="ACH_023", note="红房子链断则一起错过"),
+    dict(kind="purple", name="血脉觉醒 · 龙柱 4", quest="XueMaiJueXing", tp=("1", 3),
+         who="血脉觉醒",
+         note="梅谷湖 · 幻术师遗迹（四护法之镜）。★要回梅谷湖，且需集齐 4 张灭法面具 —— 所以排在红房子之后"),
     dict(kind="gate", name="青蛇屋蛇首机关",
          note="★开门前回头确认：上面所有跨区线都清了没有"),
 
@@ -204,6 +203,9 @@ TIMELINE = [
     dict(kind="boss", name="虎炮 雷当", ach="ACH_024"),
     dict(kind="side", name="隔绝楔子 ③ 冰雪森林段", quest="GeJueXieZi", branch="3",
          who="隔绝楔子", note="山庄之后森林结冰，回血色森林杀气塔交第三块"),
+    dict(kind="purple", name="血脉觉醒 · 龙柱 5", quest="XueMaiJueXing", tp=("1", 4),
+         who="血脉觉醒", ach="ACH_033",
+         note="★幻境庄园（Mirage Estate）带顶走廊铃铛附近；进断魂山「最后的钟声」前必须完成，完成即解锁成就"),
 
     # ==================== 阶段 9 · 断魂山 ====================
     dict(stage="断魂山", sub="霜雪正堪行 · 终局"),
